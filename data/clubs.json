@@ -1,0 +1,1378 @@
+[
+  {
+    "name": "Islanders Lacrosse Club",
+    "state": "SC",
+    "region": "Charleston / Lowcountry",
+    "city": "James Island (Charleston)",
+    "gender": "Boys & Girls",
+    "ageGroups": "Grad years 2027-2038; youth open houses aimed at K-5th grade",
+    "programType": "Travel Club",
+    "websiteUrl": null,
+    "instagramHandle": "@islanders_lc",
+    "instagramUrl": "https://www.instagram.com/islanders_lc/",
+    "linktreeUrl": null,
+    "typicalCadence": "Summer tryouts held in January at Clarke Academy, James Island (Summer 2026 tryout was Saturday, January 17); free K-5th grade open houses in early September. No Summer 2027 tryout date found announced as of Dec 27, 2026.",
+    "active2027Events": []
+  },
+  {
+    "name": "Sweetlax Loggerheads (Charleston Loggerheads)",
+    "state": "SC",
+    "region": "Charleston / Lowcountry",
+    "city": "Daniel Island (Charleston)",
+    "gender": "Boys",
+    "ageGroups": "Grad years 2028-2039 (youth through high school)",
+    "programType": "Travel Club",
+    "websiteUrl": "https://sweetlaxlacrosse.com/carolina/charleston-loggerheads/",
+    "instagramHandle": "@charleston_sweetlax",
+    "instagramUrl": "https://www.instagram.com/charleston_sweetlax/",
+    "linktreeUrl": null,
+    "typicalCadence": "Summer tryouts in January, with a March prospect day for remaining spots; fall tryouts in August (Daniel Island / SCLA Lax Ranch or Etiwan Park).",
+    "active2027Events": [
+      {
+        "name": "Loggerheads Summer 2027 Tryouts",
+        "dates": "Saturday, January 9, 2027. 11:00-12:30 for grad years 2033-2039; 1:00-2:30 PM for grad years 2028-2032 (the listing prints the first slot as 'am')",
+        "deadline": "Registration opened Dec 1, 2026; early bird $40 until Dec 12, regular $50, late $60 starting Jan 1",
+        "venue": "SCLA Lax Ranch, 1680 Oak Leaf St, Daniel Island, Charleston, SC 29492",
+        "registrationUrl": "https://sweetlaxloggerhead.leagueapps.com/events/5246904-loggerheads-tryouts--summer-2027",
+        "sourceUrl": "https://sweetlaxloggerhead.leagueapps.com/events/5246904-loggerheads-tryouts--summer-2027"
+      }
+    ]
+  },
+  {
+    "name": "Charleston Elite Lacrosse",
+    "state": "SC",
+    "region": "Charleston / Lowcountry",
+    "city": "Mount Pleasant",
+    "gender": "Boys",
+    "ageGroups": "Grad years 2031-2039 for January 2027 tryouts; Elite Futures for younger players",
+    "programType": "Travel Club",
+    "websiteUrl": "https://charlestonelitelacrosse.com/",
+    "instagramHandle": "@charlestonelitelacrosse",
+    "instagramUrl": "https://www.instagram.com/charlestonelitelacrosse/",
+    "linktreeUrl": "https://linktr.ee/charlestonelitelacrosse",
+    "typicalCadence": "Main tryouts in early January at Park West (Mount Pleasant); supplemental tryouts in March; fall program and Fall Sixes league. Also runs a Summerville team.",
+    "active2027Events": [
+      {
+        "name": "2027 Charleston Elite Tryout (Summer 2027)",
+        "dates": "Saturday, January 9, 2027, 1:00-2:30 PM",
+        "deadline": "Registration Dec 2, 2026 - Jan 9, 2027; $50 per player",
+        "venue": "Park West Recreation Multipurpose Field, Mount Pleasant, SC 29466",
+        "registrationUrl": "http://charlestonelitelacrosse.leagueapps.com/clubteams/5248721-2027-charleston-elite-tryout",
+        "sourceUrl": "http://charlestonelitelacrosse.leagueapps.com/clubteams/5248721-2027-charleston-elite-tryout"
+      }
+    ]
+  },
+  {
+    "name": "CHS Lacrosse",
+    "state": "SC",
+    "region": "Charleston / Lowcountry",
+    "city": "Mount Pleasant / Charleston (also forming Myrtle Beach teams)",
+    "gender": "Girls",
+    "ageGroups": "Club teams grad years 2028-2038; Little Laxers Pre-K-5th; LoCo Lax girls rec grades 1-7",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://chslacrosse.com/",
+    "instagramHandle": "@chs.lacrosse",
+    "instagramUrl": "https://www.instagram.com/chs.lacrosse/",
+    "linktreeUrl": "https://linktr.ee/chslacrosse",
+    "typicalCadence": "Summer club evaluations in December (Summer 2027 Charleston evaluations were Dec 11, 2026; Myrtle Beach tryouts Dec 12, 2026, both concluded); winter camps and clinics Dec-Jan; girls rec league Feb-Apr.",
+    "active2027Events": [
+      {
+        "name": "Queen of the Turf (winter skills + 4v4 FastLax)",
+        "dates": "Wednesdays, January 6, 13, 20 & 27, 2027, 5:30-7:00 PM; grad years 2031-2039",
+        "deadline": "Registration open; early bird $195 ended Dec 1, regular $220",
+        "venue": null,
+        "registrationUrl": "https://chslacrosse.com/",
+        "sourceUrl": "https://chslacrosse.com/"
+      },
+      {
+        "name": "LoCo Lax Girls Spring League (run with Lowcountry Lacrosse)",
+        "dates": "Pre-season fundamentals begin Monday, February 8, 2027; Thursday games March 4 - April 22, 2027; girls grades 1-7",
+        "deadline": "Registration closes January 2, 2027",
+        "venue": "SCLA Lax Ranch, Daniel Island",
+        "registrationUrl": "https://lowlaxlacrosse.com/loco-lax-league-girls",
+        "sourceUrl": "https://chslacrosse.com/"
+      }
+    ]
+  },
+  {
+    "name": "LoCo Lax League (formerly Charleston Youth Lacrosse League / CYLL) - Lowcountry Lacrosse",
+    "state": "SC",
+    "region": "Charleston / Lowcountry",
+    "city": "Daniel Island (Charleston)",
+    "gender": "Boys & Girls",
+    "ageGroups": "Boys grades 1-6; girls grades 1-7",
+    "programType": "Rec League",
+    "websiteUrl": "https://lowlaxlacrosse.com/loco-lax-league",
+    "instagramHandle": "@charlestonyouthlacrosse",
+    "instagramUrl": "https://www.instagram.com/charlestonyouthlacrosse/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring rec league; early bird pricing ends Oct 31, registration closes early January; pre-season fundamentals in February, games March-April. Lowlax also runs winter Box LX (Dec-Jan), January Speed Lax and Grom Lax, fall Sixes, and summer camps.",
+    "active2027Events": [
+      {
+        "name": "LoCo Lax Spring Recreation League - Boys",
+        "dates": "Spring 2027 season; boys grades 1-6 (Bantam 1-2, Lightning 3-4, Junior 5-6)",
+        "deadline": "Registration closes January 2, 2027 (late rate $300 from Jan 3)",
+        "venue": "SCLA Lax Ranch, 1680 Oak Leaf St, Daniel Island, SC",
+        "registrationUrl": "https://lowlaxlacrosse.com/loco-lax-league",
+        "sourceUrl": "https://lowlaxlacrosse.com/loco-lax-league"
+      },
+      {
+        "name": "LoCo Lax Spring Recreation League - Girls",
+        "dates": "Pre-season fundamental nights Feb 8, 11, 15, 18, 2027; practices from Feb 22; Thursday games March 4 - April 22, 2027; girls grades 1-7",
+        "deadline": "Registration closes January 2, 2027",
+        "venue": "SCLA Lax Ranch, 1680 Oak Leaf St, Daniel Island, SC",
+        "registrationUrl": "https://lowlaxlacrosse.com/loco-lax-league-girls",
+        "sourceUrl": "https://lowlaxlacrosse.com/loco-lax-league-girls"
+      },
+      {
+        "name": "Speed Lax (winter 3v3)",
+        "dates": "January 6, 13, 20 & 27, 5:00-6:00 PM (January dates in the current winter season); boys & girls grades K-5; $75",
+        "deadline": null,
+        "venue": "SCLA Lax Ranch, Daniel Island",
+        "registrationUrl": "https://lowlaxlacrosse.com/speed-lax",
+        "sourceUrl": "https://lowlaxlacrosse.com/speed-lax"
+      },
+      {
+        "name": "Grom Lax (intro for ages 3-5)",
+        "dates": "Mondays/Wednesdays January 4, 6, 11 & 13, 5:00-5:45 PM (January dates in the current winter season); boys & girls ages 3-5; $75",
+        "deadline": null,
+        "venue": "SCLA Lax Ranch, Daniel Island",
+        "registrationUrl": "https://lowlaxlacrosse.com/grom-lax",
+        "sourceUrl": "https://lowlaxlacrosse.com/grom-lax"
+      },
+      {
+        "name": "Box LX League - January games",
+        "dates": "League runs December 7 - January 21; December sessions ended, January games have limited spots at a prorated price; boys grades 1-9",
+        "deadline": null,
+        "venue": "SCLA Lax Ranch, Daniel Island",
+        "registrationUrl": "https://lowlaxlacrosse.com/box-lx-league",
+        "sourceUrl": "https://lowlaxlacrosse.com/box-lx-league"
+      }
+    ]
+  },
+  {
+    "name": "Mount Pleasant Recreation - 2027 Spring Lacrosse (SCYL league)",
+    "state": "SC",
+    "region": "Charleston / Lowcountry",
+    "city": "Mount Pleasant",
+    "gender": "Boys & Girls",
+    "ageGroups": "Ages 5-14",
+    "programType": "Rec League",
+    "websiteUrl": "https://www.tompsc.com/211/Lacrosse",
+    "instagramHandle": "@mtpleasantrec",
+    "instagramUrl": "https://www.instagram.com/mtpleasantrec/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring rec league run with South Carolina Youth Lacrosse; early registration mid-Sept to mid-Oct, regular registration late Dec to mid-Jan.",
+    "active2027Events": [
+      {
+        "name": "2027 Spring Lacrosse (Mount Pleasant / SCYL)",
+        "dates": "Spring 2027 season; the town page says SCYL will be its league for 2027 and registration is available",
+        "deadline": "Earlier 2027 league info sheet listed regular registration Dec 28, 2026 - Jan 11, 2027; the current town page does not restate a deadline",
+        "venue": "Mount Pleasant (Park West fields)",
+        "registrationUrl": "https://pci.jotform.com/form/263005091675152",
+        "sourceUrl": "https://www.tompsc.com/211/Lacrosse"
+      }
+    ]
+  },
+  {
+    "name": "City of Goose Creek Recreation - SCYL Spring Lacrosse",
+    "state": "SC",
+    "region": "Charleston / Lowcountry",
+    "city": "Goose Creek",
+    "gender": "Boys & Girls",
+    "ageGroups": "Kindergarten-8th grade",
+    "programType": "Rec League",
+    "websiteUrl": "https://www.goosecreeksc.gov/recreation/athletics/lacrosse",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Spring season February-April in partnership with SCYL; registration late Nov to mid-Jan.",
+    "active2027Events": [
+      {
+        "name": "2027 Spring Lacrosse (Goose Creek / SCYL)",
+        "dates": "Season February-April 2027; practices at Carolyn Lewis Fields, Carnes Crossroads starting in February; Saturday games",
+        "deadline": "Registration November 30, 2026 - January 14, 2027; $15 late fee after Jan 14 if space remains",
+        "venue": "Carolyn Lewis Fields, Carnes Crossroads (Summerville area)",
+        "registrationUrl": "https://www.goosecreeksc.gov/recreation/athletics/lacrosse",
+        "sourceUrl": "https://www.goosecreeksc.gov/recreation/athletics/lacrosse"
+      }
+    ]
+  },
+  {
+    "name": "Cusabo Nation Lacrosse",
+    "state": "SC",
+    "region": "Charleston / Lowcountry",
+    "city": "North Charleston",
+    "gender": "Boys & Girls",
+    "ageGroups": null,
+    "programType": "Club & Rec",
+    "websiteUrl": "https://cusabonation.org/",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Nonprofit youth lacrosse organization; site could not be read during this research (request refused), so current programs and dates are unverified.",
+    "active2027Events": []
+  },
+  {
+    "name": "Lowcountry Rush Lacrosse",
+    "state": "SC",
+    "region": "Hilton Head / Bluffton",
+    "city": "Bluffton",
+    "gender": "Boys & Girls",
+    "ageGroups": "Youth travel teams (age groups not stated on homepage)",
+    "programType": "Travel Club",
+    "websiteUrl": "https://rushlax.com/",
+    "instagramHandle": "@locorushlax",
+    "instagramUrl": "https://www.instagram.com/locorushlax/",
+    "linktreeUrl": null,
+    "typicalCadence": "Summer season tryouts in January; fall season tryouts also offered; clinics and a Level Up academy.",
+    "active2027Events": [
+      {
+        "name": "Lowcountry Rush 2027 Summer Season Tryouts",
+        "dates": "Saturday, January 16 (2027, per the Dec 15, 2026 announcement)",
+        "deadline": "Registration announced open Dec 15, 2026",
+        "venue": "May River High School, Bluffton, SC",
+        "registrationUrl": "https://rushlax.com/",
+        "sourceUrl": "https://www.instagram.com/locorushlax/p/Dg-zNjZBaw-/"
+      }
+    ]
+  },
+  {
+    "name": "Island Recreation Association - HHI Youth Lacrosse",
+    "state": "SC",
+    "region": "Hilton Head / Bluffton",
+    "city": "Hilton Head Island",
+    "gender": "Boys",
+    "ageGroups": "Boys 8U, 10U, 12U, 14U",
+    "programType": "Rec League",
+    "websiteUrl": "https://www.islandreccenter.org/spring-sports",
+    "instagramHandle": "@hhislandrec",
+    "instagramUrl": "https://www.instagram.com/hhislandrec/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring rec season February-April; early registration through early January.",
+    "active2027Events": [
+      {
+        "name": "HHI Youth Lacrosse spring season",
+        "dates": "February 8 - April 25 (spring listing showing 2027 early-registration pricing)",
+        "deadline": "Early registration through 01/07/27 ($75); $99 on/after 01/08",
+        "venue": "Crossings Soccer Field, Hilton Head Island (games mostly off island)",
+        "registrationUrl": "https://www.islandreccenter.org/spring-sports",
+        "sourceUrl": "https://www.islandreccenter.org/spring-sports"
+      }
+    ]
+  },
+  {
+    "name": "Beaufort County Parks and Recreation - Spring Youth Lacrosse",
+    "state": "SC",
+    "region": "Hilton Head / Bluffton",
+    "city": "Bluffton / Beaufort",
+    "gender": "Boys & Girls",
+    "ageGroups": "Ages 7-14; new Spring Youth Girls Lacrosse ages 7-12",
+    "programType": "Rec League",
+    "websiteUrl": "https://www.bcscrec.com/youthsports",
+    "instagramHandle": "@bcparksandrec",
+    "instagramUrl": "https://www.instagram.com/bcparksandrec/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring season; registration January 1-29.",
+    "active2027Events": [
+      {
+        "name": "2027 Spring Youth Lacrosse and new Spring Youth Girls Lacrosse",
+        "dates": "Spring 2027 season",
+        "deadline": "Register January 1 - January 29, 2027",
+        "venue": "Bluffton (county programs in Beaufort and Bluffton)",
+        "registrationUrl": "https://www.bcscrec.com/youthsports",
+        "sourceUrl": "https://www.bcscrec.com/youthsports"
+      }
+    ]
+  },
+  {
+    "name": "Columbia Elite Lacrosse",
+    "state": "SC",
+    "region": "Columbia / Midlands",
+    "city": "Columbia",
+    "gender": "Boys",
+    "ageGroups": "Summer 2027 tryouts for grad years 2028-2033",
+    "programType": "Travel Club",
+    "websiteUrl": "https://charlestonelitelacrosse.com/columbiaelite-2/",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": "https://linktr.ee/Columbiaelitelacrosse",
+    "typicalCadence": "Fall season practices at River Bluff High School; summer tryouts in January; skill sessions and box lacrosse.",
+    "active2027Events": [
+      {
+        "name": "Columbia Elite Summer 2027 Tryouts",
+        "dates": "Saturday, January 16, 2027, 10:00 AM - 1:00 PM; grad years 2028-2033",
+        "deadline": "Registration Dec 1, 2026 - Jan 16, 2027; $40, free for returning Fall 2026 players",
+        "venue": "River Bluff High School, Lexington County, SC",
+        "registrationUrl": "http://columbiaelite.leagueapps.com/clubteams/5247597-summer-2027-tryouts",
+        "sourceUrl": "http://columbiaelite.leagueapps.com/clubteams/5247597-summer-2027-tryouts"
+      }
+    ]
+  },
+  {
+    "name": "Rapids Lacrosse",
+    "state": "SC",
+    "region": "Columbia / Midlands",
+    "city": "Columbia (expansion teams in Bluffton)",
+    "gender": "Girls",
+    "ageGroups": null,
+    "programType": "Travel Club",
+    "websiteUrl": "https://rapidslacrosse.org/",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Girls club based in Columbia with Lowcountry teams; site was under maintenance during this research.",
+    "active2027Events": []
+  },
+  {
+    "name": "Columbia Lacrosse Club",
+    "state": "SC",
+    "region": "Columbia / Midlands",
+    "city": "Columbia",
+    "gender": "Boys & Girls",
+    "ageGroups": "Pre-K/K learn-to-play; summer camp grades 1-9",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://www.columbialacrosseclub.com/",
+    "instagramHandle": "@colalaxclub",
+    "instagramUrl": "https://www.instagram.com/colalaxclub/",
+    "linktreeUrl": null,
+    "typicalCadence": "Nonprofit offering youth programs, Pre-K/K intro sessions, and a summer camp.",
+    "active2027Events": []
+  },
+  {
+    "name": "Lexington County Recreation & Aging Commission - Youth Lacrosse",
+    "state": "SC",
+    "region": "Columbia / Midlands",
+    "city": "Lexington",
+    "gender": "Boys & Girls",
+    "ageGroups": "Spring 2027 boys divisions 8U, 10U, 12U",
+    "programType": "Rec League",
+    "websiteUrl": "https://www.lcrac.com/294/Lacrosse",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Spring and fall seasons in the Midlands Youth Lacrosse League; practices and home games at Red Bank Sports Complex.",
+    "active2027Events": [
+      {
+        "name": "LCRAC Boys Youth Lacrosse - Spring 2027",
+        "dates": "Practices begin week of March 1, 2027; Saturday games March 20, April 3, 10, 17, 24, 2027",
+        "deadline": null,
+        "venue": "Red Bank Sports Complex, Lexington, SC",
+        "registrationUrl": "https://secure.rec1.com/SC/lexington-county-sc/catalog",
+        "sourceUrl": "https://www.lcrac.com/295/Boys-Youth-Lacrosse-Program"
+      }
+    ]
+  },
+  {
+    "name": "Irmo Chapin Recreation Commission - Youth Lacrosse",
+    "state": "SC",
+    "region": "Columbia / Midlands",
+    "city": "Irmo / Chapin",
+    "gender": "Boys & Girls",
+    "ageGroups": "Fall boys ages 7-14; spring boys ages 7-12; spring girls ages 8-14",
+    "programType": "Rec League",
+    "websiteUrl": "https://www.icrc.net/programs-and-activities/youth-sports",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Spring and fall seasons; practices twice a week, Saturday games around Columbia.",
+    "active2027Events": []
+  },
+  {
+    "name": "Upstate Carolina Invaders Lacrosse",
+    "state": "SC",
+    "region": "Greenville / Upstate",
+    "city": "Roebuck (Spartanburg / Greenville)",
+    "gender": "Boys",
+    "ageGroups": "Youth through high school; youth summer series ages 5-11",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://www.upstatecarolinalax.com/",
+    "instagramHandle": "@upstatecarolina_invaders",
+    "instagramUrl": "https://www.instagram.com/upstatecarolina_invaders/",
+    "linktreeUrl": null,
+    "typicalCadence": "Summer and fall club seasons, winter youth clinics, youth 6v6 development league (Invader Sixes), and Palmetto Lacrosse Association play.",
+    "active2027Events": []
+  },
+  {
+    "name": "GreenLight Lacrosse",
+    "state": "SC",
+    "region": "Greenville / Upstate",
+    "city": "Greenville",
+    "gender": "Girls",
+    "ageGroups": "Youth tournament team (2035/2036), middle school and high school travel and elite",
+    "programType": "Travel Club",
+    "websiteUrl": "https://greenlightlacrosse.leagueapps.com/",
+    "instagramHandle": "@greenlightlacrosseclub",
+    "instagramUrl": "https://www.instagram.com/greenlightlacrosseclub/",
+    "linktreeUrl": null,
+    "typicalCadence": "Fall club teams September-December at JL Mann Athletic Complex; summer travel teams.",
+    "active2027Events": []
+  },
+  {
+    "name": "Greenville Youth Lacrosse (GYL) - Lowcountry Lacrosse Greenville",
+    "state": "SC",
+    "region": "Greenville / Upstate",
+    "city": "Greenville",
+    "gender": "Boys & Girls",
+    "ageGroups": "Ages 3-12 (Grom 3-5, Speed 6-9, Turbo 10-12)",
+    "programType": "Rec League",
+    "websiteUrl": "https://lowlaxlacrosse.com/greenville",
+    "instagramHandle": "@topleftgreenville",
+    "instagramUrl": "https://www.instagram.com/topleftgreenville/",
+    "linktreeUrl": null,
+    "typicalCadence": "Seasonal youth sessions in spring, summer and fall at Gary L. Pittman Park; winter youth camps in December.",
+    "active2027Events": [
+      {
+        "name": "NGU/Clemson (PLA) Winter Skills Camp",
+        "dates": "Saturday, January 9, 2027 (season listed as Winter 2027; the description text says January 9th, 2026); JV skills camp for 7th-9th grade and varsity for 10th-12th",
+        "deadline": "Registration Nov 30, 2026 - Jan 8, 2027",
+        "venue": "North Greenville University",
+        "registrationUrl": "http://lowlaxgreenville.leagueapps.com/camps/5245672-nguclemson-skills-camp",
+        "sourceUrl": "https://lowlaxgreenville.leagueapps.com/camps"
+      }
+    ]
+  },
+  {
+    "name": "Palmetto Stix Lacrosse",
+    "state": "SC",
+    "region": "Greenville / Upstate",
+    "city": "Anderson",
+    "gender": "Boys",
+    "ageGroups": null,
+    "programType": "Travel Club",
+    "websiteUrl": "https://www.ecllax.com/",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Two club seasons a year, summer (May-July) and fall (Oct-Dec), practicing at YMCA Ducworth Athletic Complex.",
+    "active2027Events": []
+  },
+  {
+    "name": "Spartan Youth Club - Boys Lacrosse",
+    "state": "SC",
+    "region": "Greenville / Upstate",
+    "city": "Spartanburg",
+    "gender": "Boys",
+    "ageGroups": "Grades K/1st-8th",
+    "programType": "Rec League",
+    "websiteUrl": "https://www.spartanyouthclub.com/laxregistration",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Spring season; registration opens November 1 and closes March 1.",
+    "active2027Events": [
+      {
+        "name": "2027 Spring Boys Lacrosse (Spartans)",
+        "dates": "Spring 2027 season; grades K/1st-8th",
+        "deadline": "Registration Nov 1, 2026 - March 1, 2027; early bird through Nov 30, 2026; returning players register by Dec 31, 2026 to keep prior roster spot",
+        "venue": "Spartanburg area",
+        "registrationUrl": "https://www.spartanyouthclub.com/laxregistration",
+        "sourceUrl": "https://www.spartanyouthclub.com/laxregistration"
+      }
+    ]
+  },
+  {
+    "name": "Myrtle Beach Lightning Lacrosse",
+    "state": "SC",
+    "region": "Myrtle Beach / Grand Strand",
+    "city": "Myrtle Beach",
+    "gender": "Boys & Girls",
+    "ageGroups": "Middle school and high school travel; Lil' Boltz girls ages 12 & under",
+    "programType": "Travel Club",
+    "websiteUrl": "https://myrtlebeachlightninglacrosse.com/",
+    "instagramHandle": "@mbllax2021",
+    "instagramUrl": "https://www.instagram.com/mbllax2021/",
+    "linktreeUrl": null,
+    "typicalCadence": "Summer travel season (early registration pricing through April) and fall season; indoor Speed Lacrosse league.",
+    "active2027Events": []
+  },
+  {
+    "name": "CLA South (Fort Mill Lakers / Indian Land Chiefs) - Carolina Lacrosse Association",
+    "state": "SC",
+    "region": "Charlotte / Lake Norman",
+    "city": "Fort Mill / Indian Land",
+    "gender": "Boys & Girls",
+    "ageGroups": "K-8",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://www.carolinalacrosseassociation.com/regions/charlotte-1",
+    "instagramHandle": "@fortmilllakers",
+    "instagramUrl": "https://www.instagram.com/fortmilllakers/",
+    "linktreeUrl": null,
+    "typicalCadence": "Hometown rec clubs for York County (Fort Mill, Rock Hill, Tega Cay, Lake Wylie, Clover, Indian Land); spring town league registration in winter. Site also links @indianlandchiefs.",
+    "active2027Events": []
+  },
+  {
+    "name": "Piedmont Elite Lacrosse",
+    "state": "SC",
+    "region": "Charlotte / Lake Norman",
+    "city": "Fort Mill / Rock Hill (York County)",
+    "gender": "Boys",
+    "ageGroups": null,
+    "programType": "Travel Club",
+    "websiteUrl": "https://charlestonelitelacrosse.com/piedmontelite/",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "New boys club (announced early 2026) in the Elite family with Charleston Elite and Columbia Elite; summer club teams.",
+    "active2027Events": []
+  },
+  {
+    "name": "South Carolina Youth Lacrosse (SCYL)",
+    "state": "SC",
+    "region": "Statewide SC",
+    "city": "Statewide (Charleston-area sites incl. Mount Pleasant, Goose Creek, Summerville, Daniel Island)",
+    "gender": "Boys & Girls",
+    "ageGroups": "Grades K-8",
+    "programType": "Governing Body / League",
+    "websiteUrl": "https://www.southcarolinayouthlacrosse.org/",
+    "instagramHandle": "@scyouthlacrosse",
+    "instagramUrl": "https://www.instagram.com/scyouthlacrosse/",
+    "linktreeUrl": null,
+    "typicalCadence": "Statewide spring sixes rec league through rec departments and schools, ending with the Logan Janik Memorial Open jamboree; fall clinic series and camps. Registration for 2027 spring is offered through Mount Pleasant and Goose Creek.",
+    "active2027Events": []
+  },
+  {
+    "name": "Carolina Lacrosse Association (CLA)",
+    "state": "NC",
+    "region": "Charlotte / Lake Norman",
+    "city": "Charlotte / Lake Norman / South Charlotte",
+    "gender": "Boys & Girls",
+    "ageGroups": "K-8 rec; travel programs beyond",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://clalax.com/",
+    "instagramHandle": "@clalax",
+    "instagramUrl": "https://www.instagram.com/clalax/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring town rec league starting in March; winter programs; summer camps. Hometown clubs include Lake Norman Miners, South Charlotte Cardinals, Fort Mill Lakers, Indian Land Chiefs.",
+    "active2027Events": [
+      {
+        "name": "CLA Spring 2027 Town League (Spring Rec)",
+        "dates": "Spring 2027; town league starts in March; boys & girls K-8",
+        "deadline": "Early bird $250 through Jan 15, then $300",
+        "venue": "South Charlotte, Fort Mill, Lake Norman, Indian Land",
+        "registrationUrl": "https://clalax.com/",
+        "sourceUrl": "https://clalax.com/"
+      }
+    ]
+  },
+  {
+    "name": "Carolina Miners (CLA Lake Norman)",
+    "state": "NC",
+    "region": "Charlotte / Lake Norman",
+    "city": "Huntersville",
+    "gender": "Boys & Girls",
+    "ageGroups": "K-8 rec; competitive boys and girls travel",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://carolinaminerslax.com/",
+    "instagramHandle": "@carolinaminers",
+    "instagramUrl": "https://www.instagram.com/carolinaminers/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring town league; travel evaluations.",
+    "active2027Events": [
+      {
+        "name": "Lake Norman Miners Spring 2027 town league",
+        "dates": "Practices begin week of March 2; Crown Classic kickoff March 6; first league games March 7, 2027; boys & girls K-8",
+        "deadline": "$250 early bird; $300 beginning Jan 16",
+        "venue": "Prosperity Athletic Club and/or Huntersville Athletic Park",
+        "registrationUrl": "https://carolinaminerslax.com/",
+        "sourceUrl": "https://carolinaminerslax.com/"
+      }
+    ]
+  },
+  {
+    "name": "Team Carolina",
+    "state": "NC",
+    "region": "Charlotte / Lake Norman",
+    "city": "Charlotte",
+    "gender": "Boys",
+    "ageGroups": "Grades 2-12 (Futures through high school)",
+    "programType": "Travel Club",
+    "websiteUrl": "https://www.laxteamcarolina.com/",
+    "instagramHandle": "@teamcarolinalax",
+    "instagramUrl": "https://www.instagram.com/teamcarolinalax/",
+    "linktreeUrl": null,
+    "typicalCadence": "Year-round boys travel; summer tryouts late June to mid-July (2026 tryouts ran June 27 - July 12 at Elon Park); free evaluations by request.",
+    "active2027Events": []
+  },
+  {
+    "name": "Team 91 Charlotte",
+    "state": "NC",
+    "region": "Charlotte / Lake Norman",
+    "city": "Charlotte",
+    "gender": "Boys & Girls",
+    "ageGroups": "Travel grad years 2028-2037; Ducks spring rec grades 1-6",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://charlotte.team91lacrosse.com/",
+    "instagramHandle": "@team91clt",
+    "instagramUrl": "https://www.instagram.com/team91clt/",
+    "linktreeUrl": "https://linktr.ee/Team247lax",
+    "typicalCadence": "Travel tryouts in summer/fall (Summer 2027 boys tryouts were Nov 16, 2026; girls Nov 19, 2026); winter academies and winter league; Ducks spring rec league late Feb-May.",
+    "active2027Events": [
+      {
+        "name": "2027 Ducks Boys & Girls Spring Rec Lacrosse League",
+        "dates": "Late February through early/mid-May 2027; boys and girls grades 1-6",
+        "deadline": null,
+        "venue": "Charlotte",
+        "registrationUrl": "https://charlotte.team91lacrosse.com/2027-boys-ducks",
+        "sourceUrl": "https://charlotte.team91lacrosse.com/2027-boys-ducks"
+      }
+    ]
+  },
+  {
+    "name": "Sweetlax Carolina",
+    "state": "NC",
+    "region": "Charlotte / Lake Norman",
+    "city": "Charlotte (tryouts also in Bermuda Run and Charleston)",
+    "gender": "Boys",
+    "ageGroups": null,
+    "programType": "Travel Club",
+    "websiteUrl": "https://sweetlaxlacrosse.com/carolina/sweetlax-carolina/",
+    "instagramHandle": "@sweetlax_carolina",
+    "instagramUrl": "https://www.instagram.com/sweetlax_carolina/",
+    "linktreeUrl": null,
+    "typicalCadence": "Fall and summer tryouts in July/August (Fall 2026 & Summer 2027 tryouts were July 21-22 and Aug 1-2, 2026).",
+    "active2027Events": []
+  },
+  {
+    "name": "ULTIMATE Lacrosse Charlotte",
+    "state": "NC",
+    "region": "Charlotte / Lake Norman",
+    "city": "Charlotte",
+    "gender": "Girls",
+    "ageGroups": "Grad years 2028-2037",
+    "programType": "Travel Club",
+    "websiteUrl": "https://ultimategoallacrosse.com/charlotte",
+    "instagramHandle": "@ultimateclt",
+    "instagramUrl": "https://www.instagram.com/ultimateclt/",
+    "linktreeUrl": null,
+    "typicalCadence": "Supplemental tryouts in February; January winter clinics; runs NCRLA rec programs.",
+    "active2027Events": [
+      {
+        "name": "ULTIMATE Charlotte Supplemental Tryouts for 2031-2037s",
+        "dates": "Sunday, February 7, 2027, 10:00-11:30 AM",
+        "deadline": null,
+        "venue": null,
+        "registrationUrl": "https://ultimategoallacrosse.com/charlotte",
+        "sourceUrl": "https://ultimategoallacrosse.com/charlotte"
+      },
+      {
+        "name": "ULTIMATE Charlotte Winter Lacrosse Clinics",
+        "dates": "January 2027",
+        "deadline": null,
+        "venue": null,
+        "registrationUrl": "https://ultimategoallacrosse.com/charlotte",
+        "sourceUrl": "https://ultimategoallacrosse.com/charlotte"
+      }
+    ]
+  },
+  {
+    "name": "Style Lacrosse Club",
+    "state": "NC",
+    "region": "Charlotte / Lake Norman",
+    "city": "Charlotte",
+    "gender": "Girls",
+    "ageGroups": "Grad years 2028-2036",
+    "programType": "Travel Club",
+    "websiteUrl": "https://www.stylelacrosse.com/",
+    "instagramHandle": "@stylelaxcla",
+    "instagramUrl": "https://www.instagram.com/stylelaxcla/",
+    "linktreeUrl": null,
+    "typicalCadence": "Girls travel club in the CLA network; entry by interest form and evaluation.",
+    "active2027Events": []
+  },
+  {
+    "name": "North Carolina Recreational Lacrosse (NCRLA, powered by ULTIMATE)",
+    "state": "NC",
+    "region": "Statewide NC",
+    "city": "Charlotte area and Triangle (Cornelius, Matthews, Charlotte, Fort Mill, Mooresville, Chapel Hill, Wake Forest, Durham)",
+    "gender": "Girls",
+    "ageGroups": "6U, 8U, 10U, 12U (boys up to U8)",
+    "programType": "Rec League",
+    "websiteUrl": "https://ncreclacrosse.com/",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Spring rec league March-April; fall clinics.",
+    "active2027Events": [
+      {
+        "name": "NCRLA Spring 2027 Youth League (Charlotte area)",
+        "dates": "March 1 - April 24, 2027; NCRLA Play Day March 6; teams: Cornelius Outlaws, Matthews Cedar Storm, Queen City Crown",
+        "deadline": null,
+        "venue": "Robbins Park (Cornelius), Antioch Elementary (Matthews), Charlotte Country Day",
+        "registrationUrl": "https://ncreclacrosse.com/north-carolina-recreational-lacrosse-spring-2027-youth-league/",
+        "sourceUrl": "https://ncreclacrosse.com/north-carolina-recreational-lacrosse-spring-2027-youth-league/"
+      }
+    ]
+  },
+  {
+    "name": "United Lacrosse Association (United LKN)",
+    "state": "NC",
+    "region": "Charlotte / Lake Norman",
+    "city": "Lake Norman (Mooresville, Cornelius, Denver, Concord, Hickory)",
+    "gender": "Boys & Girls",
+    "ageGroups": "Varies by member club, roughly grades 1-8",
+    "programType": "Governing Body / League",
+    "websiteUrl": "https://unitedlknlax.com/",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Multi-town rec association; member clubs: Running Rebels, LKN Outlaws, Denver Comets, Tune Squad, Hickory Bears. Spring registration promoted on site.",
+    "active2027Events": []
+  },
+  {
+    "name": "Running Rebels Lacrosse Club",
+    "state": "NC",
+    "region": "Charlotte / Lake Norman",
+    "city": "Mooresville",
+    "gender": "Boys & Girls",
+    "ageGroups": "Grades 1-8 (K-8 boys divisions listed for spring)",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://www.runningrebelslc.com/",
+    "instagramHandle": "@runningrebelslacrosse",
+    "instagramUrl": "https://www.instagram.com/runningrebelslacrosse/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring rec league; fall travel tryouts in July.",
+    "active2027Events": []
+  },
+  {
+    "name": "LKN Outlaws Lacrosse Club",
+    "state": "NC",
+    "region": "Charlotte / Lake Norman",
+    "city": "Cornelius",
+    "gender": "Boys & Girls",
+    "ageGroups": "Pre-K through 8th grade",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://unitedlknlax.com/outlaws",
+    "instagramHandle": "@lknoutlaws_lacrosse",
+    "instagramUrl": "https://www.instagram.com/lknoutlaws_lacrosse/",
+    "linktreeUrl": null,
+    "typicalCadence": "Year-round programming; spring registration typically opens in winter.",
+    "active2027Events": []
+  },
+  {
+    "name": "Premier Carolina Lacrosse",
+    "state": "NC",
+    "region": "Charlotte / Lake Norman",
+    "city": "Lake Norman",
+    "gender": "Boys & Girls",
+    "ageGroups": null,
+    "programType": "Travel Club",
+    "websiteUrl": "https://www.pclacrossenc.com/",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Club program with tryouts; also tied to Outlaws and Rebels recreation.",
+    "active2027Events": []
+  },
+  {
+    "name": "Team 91 Carolina",
+    "state": "NC",
+    "region": "Raleigh-Durham / Triangle",
+    "city": "Apex / Cary",
+    "gender": "Boys & Girls",
+    "ageGroups": "Travel grad years 2028-2038; girls spring rec K-8",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://carolina.team91lacrosse.com/",
+    "instagramHandle": "@team91carolina",
+    "instagramUrl": "https://www.instagram.com/team91carolina/",
+    "linktreeUrl": null,
+    "typicalCadence": "Club tryouts in summer (July); girls spring rec starts mid-February; Triangle Select League in spring; winter workouts.",
+    "active2027Events": [
+      {
+        "name": "Team 91 Girls Spring Rec League - Spring 2027",
+        "dates": "Starting mid-February 2027; Saturday games March-April; girls K-8th grade",
+        "deadline": null,
+        "venue": "Apex & Cary",
+        "registrationUrl": "https://carolina.team91lacrosse.com/spring-rec-teams/",
+        "sourceUrl": "https://carolina.team91lacrosse.com/spring-rec-teams()"
+      }
+    ]
+  },
+  {
+    "name": "Red Devil Lacrosse (Red Devil Sweetlax)",
+    "state": "NC",
+    "region": "Raleigh-Durham / Triangle",
+    "city": "Apex / Cary",
+    "gender": "Boys & Girls",
+    "ageGroups": "K-12; travel grad years 2027-2037",
+    "programType": "Travel Club",
+    "websiteUrl": "https://www.reddevillax.com",
+    "instagramHandle": "@reddevilslaxnc",
+    "instagramUrl": "https://www.instagram.com/reddevilslaxnc/",
+    "linktreeUrl": null,
+    "typicalCadence": "Fall travel tryouts in July; also has a Coast program.",
+    "active2027Events": [
+      {
+        "name": "Winter Box Lacrosse 2027",
+        "dates": "Sundays January 10, 17, 24, 31, 2027; 5th-8th grade 12:00-2:00 PM, 9th-12th grade 2:00-4:00 PM; local tournament February 6-7",
+        "deadline": null,
+        "venue": null,
+        "registrationUrl": "https://www.reddevillax.com",
+        "sourceUrl": "https://www.instagram.com/reddevilslaxnc/"
+      }
+    ]
+  },
+  {
+    "name": "Carolina Rivals Lacrosse",
+    "state": "NC",
+    "region": "Raleigh-Durham / Triangle",
+    "city": "Durham / Cary / Apex / Raleigh",
+    "gender": "Boys",
+    "ageGroups": "Grades 1-6 (Winter Academy grades 1-8)",
+    "programType": "Rec League",
+    "websiteUrl": "https://rivalslacrosse.com/",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Spring sixes rec league February-April; winter academy in December-January.",
+    "active2027Events": [
+      {
+        "name": "Carolina Rivals Winter Academy Series",
+        "dates": "December 19, 2026, January 2 and January 16, 2027; grades 1-5 9:00-10:00 AM, grades 6-8 10:00-11:00 AM; $150",
+        "deadline": null,
+        "venue": "Durham Academy",
+        "registrationUrl": "https://rivalslacrosse.com/",
+        "sourceUrl": "https://rivalslacrosse.com/"
+      },
+      {
+        "name": "Carolina Rivals Spring 2027 Recreation League",
+        "dates": "February-April 2027; weekday practices begin week of March 8, 2027; boys grades 1-6; $295",
+        "deadline": null,
+        "venue": "Regional sites incl. West Lake Middle School (South Wake) and Cary Elementary",
+        "registrationUrl": "https://rivalslacrosse.com/",
+        "sourceUrl": "https://rivalslacrosse.com/"
+      }
+    ]
+  },
+  {
+    "name": "919 Lacrosse Association",
+    "state": "NC",
+    "region": "Raleigh-Durham / Triangle",
+    "city": "Triangle (Raleigh-Durham)",
+    "gender": "Boys",
+    "ageGroups": "K-12",
+    "programType": "Training / Camps",
+    "websiteUrl": "https://www.919lacrossenc.com/",
+    "instagramHandle": "@919lacrossenc",
+    "instagramUrl": "https://www.instagram.com/919lacrossenc/",
+    "linktreeUrl": null,
+    "typicalCadence": "7v7 and 3v3 leagues, camps and training year-round.",
+    "active2027Events": [
+      {
+        "name": "Iron Man 3v3 League (Jan/Feb)",
+        "dates": "January-February (winter league); grades K-10th",
+        "deadline": "Register by Dec 28",
+        "venue": null,
+        "registrationUrl": "https://www.919lacrossenc.com/",
+        "sourceUrl": "https://www.919lacrossenc.com/"
+      }
+    ]
+  },
+  {
+    "name": "Wake Forest Whippets",
+    "state": "NC",
+    "region": "Raleigh-Durham / Triangle",
+    "city": "Wake Forest",
+    "gender": "Girls",
+    "ageGroups": "Grades 1-12 (spring youth 1st-8th)",
+    "programType": "Rec League",
+    "websiteUrl": "https://wakeforestwhippets.teamsnapsites.com/",
+    "instagramHandle": "@wakeforestwhippets",
+    "instagramUrl": "https://www.instagram.com/wakeforestwhippets/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring and fall programs; spring registration opens in December; member of NCRLA / NCGLL.",
+    "active2027Events": []
+  },
+  {
+    "name": "Carolina Mavericks Lacrosse",
+    "state": "NC",
+    "region": "Raleigh-Durham / Triangle",
+    "city": "Chapel Hill",
+    "gender": "Boys",
+    "ageGroups": "3rd-6th grade travel (grad years 2033-2036); clinics 1st-8th",
+    "programType": "Travel Club",
+    "websiteUrl": "https://carolinamavericks.com/",
+    "instagramHandle": "@carolinamavericks",
+    "instagramUrl": "https://www.instagram.com/carolinamavericks/",
+    "linktreeUrl": null,
+    "typicalCadence": "Fall travel Sept-Nov and summer/spring April-June; fall travel tryouts.",
+    "active2027Events": []
+  },
+  {
+    "name": "Orange County Recreational Lacrosse",
+    "state": "NC",
+    "region": "Raleigh-Durham / Triangle",
+    "city": "Chapel Hill / Durham / Hillsborough / Mebane",
+    "gender": "Boys & Girls",
+    "ageGroups": "K-5th grade (some 6th graders)",
+    "programType": "Rec League",
+    "websiteUrl": "https://orangecountyreclax.com/",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Spring season; Chapel Hill teams register through Chapel Hill Parks and Recreation (spring registration begins March 2, 2027).",
+    "active2027Events": [
+      {
+        "name": "Orange County Rec Lacrosse 2027 Spring season",
+        "dates": "Spring 2027; teams: Chapel Hill Cheetahs, Orange County Orcas, Durham Warbirds, Alamance Rams",
+        "deadline": null,
+        "venue": "Homestead Park (Chapel Hill), Rogers Herr MS (Durham), Orange County Sportsplex (Hillsborough)",
+        "registrationUrl": "https://orangecountyreclax.com/",
+        "sourceUrl": "https://orangecountyreclax.com/"
+      }
+    ]
+  },
+  {
+    "name": "Oak City Lacrosse Academy",
+    "state": "NC",
+    "region": "Raleigh-Durham / Triangle",
+    "city": "Raleigh",
+    "gender": "Boys & Girls",
+    "ageGroups": "Grades 1-8",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://www.oakcitylacrosse.com/",
+    "instagramHandle": "@oakcitylax",
+    "instagramUrl": "https://www.instagram.com/oakcitylax/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring and fall seasons.",
+    "active2027Events": [
+      {
+        "name": "Oak City Spring 2027",
+        "dates": "Weekend of Feb 14 - May 9, 2027; grades 1-8 boys and girls",
+        "deadline": null,
+        "venue": "Centennial Campus MS; weeknight trainings also in North Raleigh near I-540",
+        "registrationUrl": "https://www.oakcitylacrosse.com/",
+        "sourceUrl": "https://www.oakcitylacrosse.com/"
+      }
+    ]
+  },
+  {
+    "name": "Midtown Raleigh Lacrosse",
+    "state": "NC",
+    "region": "Raleigh-Durham / Triangle",
+    "city": "Raleigh",
+    "gender": "Boys",
+    "ageGroups": "Rec grades K-6; summer camp K-8 boys & girls",
+    "programType": "Rec League",
+    "websiteUrl": "https://midtownraleighlax.com/",
+    "instagramHandle": "@midtownraleighlax",
+    "instagramUrl": "https://www.instagram.com/midtownraleighlax/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring rec season February-May.",
+    "active2027Events": [
+      {
+        "name": "Midtown Rec Spring 2027",
+        "dates": "February 20 - May 8, 2027; boys grades K-6; Saturday games; $425",
+        "deadline": null,
+        "venue": "Raleigh",
+        "registrationUrl": "https://midtownraleighlax.com/",
+        "sourceUrl": "https://midtownraleighlax.com/"
+      }
+    ]
+  },
+  {
+    "name": "Carolina Youth Lacrosse Club",
+    "state": "NC",
+    "region": "Raleigh-Durham / Triangle",
+    "city": "Raleigh / Wake Forest",
+    "gender": "Boys & Girls",
+    "ageGroups": "K-8th grade",
+    "programType": "Rec League",
+    "websiteUrl": "https://www.cylclax.com/",
+    "instagramHandle": "@carolinayouthlacrosseclub",
+    "instagramUrl": "https://www.instagram.com/carolinayouthlacrosseclub/",
+    "linktreeUrl": null,
+    "typicalCadence": "Low-cost rec practices and games; fall clinics. Site blocked automated reading during this research.",
+    "active2027Events": []
+  },
+  {
+    "name": "ULTIMATE Lacrosse Carolina (Triangle)",
+    "state": "NC",
+    "region": "Raleigh-Durham / Triangle",
+    "city": "Chapel Hill / Raleigh / Apex",
+    "gender": "Girls",
+    "ageGroups": null,
+    "programType": "Travel Club",
+    "websiteUrl": "https://ultimategoallacrosse.com/carolina",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Girls travel; winter training, winter league and LaxKids clinics; joined forces with AFA Lacrosse.",
+    "active2027Events": [
+      {
+        "name": "ULTIMATE Carolina Winter Lacrosse Training & Winter Lacrosse League 2027",
+        "dates": "Winter 2027 (exact dates not captured)",
+        "deadline": null,
+        "venue": null,
+        "registrationUrl": "https://ultimategoallacrosse.com/carolina",
+        "sourceUrl": "https://ultimategoallacrosse.com/carolina"
+      }
+    ]
+  },
+  {
+    "name": "South Wake Lacrosse (Junior Mustangs)",
+    "state": "NC",
+    "region": "Raleigh-Durham / Triangle",
+    "city": "Apex / Cary",
+    "gender": "Boys",
+    "ageGroups": "5th-8th grade",
+    "programType": "Rec League",
+    "websiteUrl": "https://jrmustangs.com/",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Spring middle school season.",
+    "active2027Events": []
+  },
+  {
+    "name": "Triad Youth Lacrosse Association (TYLA)",
+    "state": "NC",
+    "region": "Greensboro-Winston / Triad",
+    "city": "Greensboro",
+    "gender": "Boys & Girls",
+    "ageGroups": "K-8",
+    "programType": "Rec League",
+    "websiteUrl": "https://www.triadyouthlacrosse.com/",
+    "instagramHandle": "@triadyouthlacrosse",
+    "instagramUrl": "https://www.instagram.com/triadyouthlacrosse/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring season February-May in PCLA; fall clinics; January beginner clinics with Greensboro Parks & Rec.",
+    "active2027Events": [
+      {
+        "name": "TYLA Boys & Girls Spring 2027",
+        "dates": "February 20 - May 8, 2027; K-8 boys & girls",
+        "deadline": null,
+        "venue": "Greensboro (games in 5 PCLA counties)",
+        "registrationUrl": "https://www.triadyouthlacrosse.com/",
+        "sourceUrl": "https://www.triadyouthlacrosse.com/"
+      },
+      {
+        "name": "Youth Lacrosse Clinics - Beginners and Experienced CoEd (Greensboro Parks & Rec)",
+        "dates": "January 6, 13, 20, 27, 6:30-7:30 PM",
+        "deadline": null,
+        "venue": "Greensboro",
+        "registrationUrl": "https://www.triadyouthlacrosse.com/",
+        "sourceUrl": "https://www.triadyouthlacrosse.com/"
+      }
+    ]
+  },
+  {
+    "name": "Piedmont Community Lacrosse Association (PCLA)",
+    "state": "NC",
+    "region": "Greensboro-Winston / Triad",
+    "city": "Greensboro / Winston-Salem / High Point / Kernersville / Davie County",
+    "gender": "Boys & Girls",
+    "ageGroups": "K-8th grade",
+    "programType": "Governing Body / League",
+    "websiteUrl": "https://www.ncpclalax.com/",
+    "instagramHandle": "@ncpclalax",
+    "instagramUrl": "https://www.instagram.com/ncpclalax/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring association season for member clubs: 6 Kings, Davidson Youth LA (girls), Davie County, Deep River (High Point), Kernersville Cannons, ORYA Girls, SE Falcons, TYLA, Winston-Salem.",
+    "active2027Events": []
+  },
+  {
+    "name": "Winston-Salem Lacrosse",
+    "state": "NC",
+    "region": "Greensboro-Winston / Triad",
+    "city": "Winston-Salem",
+    "gender": "Boys & Girls",
+    "ageGroups": "Boys K-8; girls grades 3-8",
+    "programType": "Rec League",
+    "websiteUrl": "https://www.winstonsalemlacrosse.com/",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Spring season in PCLA; practices start mid-February.",
+    "active2027Events": [
+      {
+        "name": "Winston-Salem 2027 Boys & Girls Spring Registration",
+        "dates": "Spring 2027; boys practices start mid-February at Crossnore, 1001 Reynolda Rd; Saturday games",
+        "deadline": null,
+        "venue": "Crossnore, 1001 Reynolda Rd, Winston-Salem, NC 27104",
+        "registrationUrl": "https://www.winstonsalemlacrosse.com/",
+        "sourceUrl": "https://www.winstonsalemlacrosse.com/"
+      }
+    ]
+  },
+  {
+    "name": "Team 91 Triad",
+    "state": "NC",
+    "region": "Greensboro-Winston / Triad",
+    "city": "Greensboro / Winston-Salem",
+    "gender": "Boys & Girls",
+    "ageGroups": null,
+    "programType": "Travel Club",
+    "websiteUrl": "https://triad.team91lacrosse.com/",
+    "instagramHandle": "@team91triad",
+    "instagramUrl": "https://www.instagram.com/team91triad/",
+    "linktreeUrl": null,
+    "typicalCadence": "Travel program led with High Point University coaching staff; site says travel tryout information coming soon.",
+    "active2027Events": []
+  },
+  {
+    "name": "336 Lacrosse Club",
+    "state": "NC",
+    "region": "Greensboro-Winston / Triad",
+    "city": "Winston-Salem",
+    "gender": "Boys & Girls",
+    "ageGroups": "Middle school travel (7th-8th graders, experienced 6th graders)",
+    "programType": "Travel Club",
+    "websiteUrl": null,
+    "instagramHandle": "@336lc",
+    "instagramUrl": "https://www.instagram.com/336lc/",
+    "linktreeUrl": null,
+    "typicalCadence": "Fall tryouts in July (Fall 2025 tryout was July 13 at Fulton YMCA). Gender not confirmed from sources reviewed.",
+    "active2027Events": []
+  },
+  {
+    "name": "Triad Blackhawks Lacrosse",
+    "state": "NC",
+    "region": "Greensboro-Winston / Triad",
+    "city": "Triad",
+    "gender": "Boys & Girls",
+    "ageGroups": "Youth, high school and adults",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://www.triadblackhawks.com/",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Club since 2008; site blocked automated reading, so current details unverified. Gender not confirmed from sources reviewed.",
+    "active2027Events": []
+  },
+  {
+    "name": "Asheville Empire Lacrosse",
+    "state": "NC",
+    "region": "Asheville / Western NC",
+    "city": "Asheville",
+    "gender": "Boys & Girls",
+    "ageGroups": "Ages 6-18; Littles 4-6; boys 7U/10U/12U/14U",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://ashevilleempire.com/",
+    "instagramHandle": "@ashevilleempirelax",
+    "instagramUrl": "https://www.instagram.com/ashevilleempirelax/",
+    "linktreeUrl": null,
+    "typicalCadence": "Fall ball, winter sixes January-February, spring rec, summer tournament teams.",
+    "active2027Events": [
+      {
+        "name": "Winter Sixes Program",
+        "dates": "Sundays, January 10 through February 7, 1:00-5:00 PM; 8U through high school, boys & girls (year not printed on page; registration listed as open)",
+        "deadline": null,
+        "venue": "John B. Lewis Soccer Complex, 498 Azalea Rd E, Asheville, NC 28805",
+        "registrationUrl": "https://ashevilleempire.com/programs/winter/",
+        "sourceUrl": "https://ashevilleempire.com/programs/winter/"
+      }
+    ]
+  },
+  {
+    "name": "Cape Fear Shamrocks",
+    "state": "NC",
+    "region": "Wilmington / Coastal NC",
+    "city": "Wilmington",
+    "gender": "Boys & Girls",
+    "ageGroups": "Youth through high school club teams by grad year",
+    "programType": "Travel Club",
+    "websiteUrl": "https://shamrockslacrosse-nc.com/",
+    "instagramHandle": "@cape_fear_shamrocks",
+    "instagramUrl": "https://www.instagram.com/cape_fear_shamrocks/",
+    "linktreeUrl": null,
+    "typicalCadence": "Nonprofit club since 2012; skills clinics (e.g., Nov 30 clinic at North Regional Park); youth lax page says details coming soon.",
+    "active2027Events": []
+  },
+  {
+    "name": "East Carolina Youth Lacrosse League (ECYLL)",
+    "state": "NC",
+    "region": "Wilmington / Coastal NC",
+    "city": "Eastern NC",
+    "gender": "Boys & Girls",
+    "ageGroups": "Youth through middle school",
+    "programType": "Governing Body / League",
+    "websiteUrl": "https://ecyll.com/",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Spring rec league for member clubs including New Bern, Carteret, Jacksonville/Onslow, Topsail, Newport and Havelock.",
+    "active2027Events": []
+  },
+  {
+    "name": "New Bern Youth Lacrosse",
+    "state": "NC",
+    "region": "Wilmington / Coastal NC",
+    "city": "New Bern",
+    "gender": "Boys & Girls",
+    "ageGroups": "Ages 6-14",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://newbernyouthlacrosse.org/",
+    "instagramHandle": "@newbernlacrosseclub",
+    "instagramUrl": "https://www.instagram.com/newbernlacrosseclub/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring rec season; site says spring registration is open.",
+    "active2027Events": [
+      {
+        "name": "New Bern Spring Rec",
+        "dates": "Spring season (site banner: spring rec registration is now open; year not stated on the page)",
+        "deadline": null,
+        "venue": "New Bern",
+        "registrationUrl": "https://newbernyouthlacrosse.org/spring-rec",
+        "sourceUrl": "https://newbernyouthlacrosse.org/"
+      }
+    ]
+  },
+  {
+    "name": "Topsail Youth Lacrosse Association",
+    "state": "NC",
+    "region": "Wilmington / Coastal NC",
+    "city": "Hampstead",
+    "gender": "Boys & Girls",
+    "ageGroups": "Kindergarten-8th grade",
+    "programType": "Rec League",
+    "websiteUrl": "https://www.topsailyouthlax.org/",
+    "instagramHandle": "@topsailyouthlacrosse",
+    "instagramUrl": "https://www.instagram.com/topsailyouthlacrosse/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring season late February-mid-May in ECYLL; fall instructional season.",
+    "active2027Events": [
+      {
+        "name": "TYLA Spring 2027",
+        "dates": "Spring 2027 (site links TYLA Spring 2027)",
+        "deadline": "Jersey store closes February 1, 2027",
+        "venue": "Hampstead / Topsail area",
+        "registrationUrl": "https://www.topsailyouthlax.org/",
+        "sourceUrl": "https://www.topsailyouthlax.org/"
+      }
+    ]
+  },
+  {
+    "name": "Carteret Youth Lacrosse Association (Tomahawks)",
+    "state": "NC",
+    "region": "Wilmington / Coastal NC",
+    "city": "Cape Carteret",
+    "gender": "Boys & Girls",
+    "ageGroups": "Ages 6-14; boys 8U/10U/12U/14U; girls elementary and middle school",
+    "programType": "Rec League",
+    "websiteUrl": "https://carteretyouthlacrosse.com/",
+    "instagramHandle": "@carteretyouthlacrosse",
+    "instagramUrl": "https://www.instagram.com/carteretyouthlacrosse/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring and fall seasons in ECYLL; site says spring registration is open.",
+    "active2027Events": []
+  },
+  {
+    "name": "Pitt County Youth Lacrosse (Pitt Lax)",
+    "state": "NC",
+    "region": "Wilmington / Coastal NC",
+    "city": "Greenville",
+    "gender": "Boys & Girls",
+    "ageGroups": "K-8th grade",
+    "programType": "Rec League",
+    "websiteUrl": "https://www.pittlax.com/",
+    "instagramHandle": "@pittlax",
+    "instagramUrl": "https://www.instagram.com/pittlax/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring season January-May in ECYLL; fall program.",
+    "active2027Events": [
+      {
+        "name": "Pitt Lax Spring 2027 Rec Lacrosse",
+        "dates": "Practices January-May; Saturday league games March-May; local play K-4, league play 4th-8th",
+        "deadline": "Early bird discount: register by December 31, 2026 ($35 off)",
+        "venue": "Greenville, NC and ECYLL sites",
+        "registrationUrl": "https://www.pittlax.com/",
+        "sourceUrl": "https://www.pittlax.com/"
+      }
+    ]
+  },
+  {
+    "name": "Havelock Youth Rams Lacrosse",
+    "state": "NC",
+    "region": "Wilmington / Coastal NC",
+    "city": "Havelock",
+    "gender": "Boys & Girls",
+    "ageGroups": "Boys 8U-14U; elementary girls K-5th",
+    "programType": "Rec League",
+    "websiteUrl": "https://account.usalacrosse.com/event/view/eea5276c-014f-4dd6-9a19-e1e3103c6ef2",
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Spring season late January-May in ECYLL.",
+    "active2027Events": [
+      {
+        "name": "Havelock Youth Rams 2027 Spring Rec Season",
+        "dates": "January 30 - May 15, 2027; practices start January 30; games start first week of March",
+        "deadline": "$25 discount if purchased by 12/31/2026",
+        "venue": "Walter B. Jones Park, Havelock",
+        "registrationUrl": "https://account.usalacrosse.com/event/view/eea5276c-014f-4dd6-9a19-e1e3103c6ef2",
+        "sourceUrl": "https://account.usalacrosse.com/event/view/eea5276c-014f-4dd6-9a19-e1e3103c6ef2"
+      }
+    ]
+  },
+  {
+    "name": "Wrightsville Beach Lacrosse Club",
+    "state": "NC",
+    "region": "Wilmington / Coastal NC",
+    "city": "Wrightsville Beach",
+    "gender": "Boys & Girls",
+    "ageGroups": "Ages 6-14",
+    "programType": "Rec League",
+    "websiteUrl": null,
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Nonprofit youth league; programs listed through Wrightsville Beach Parks & Recreation.",
+    "active2027Events": []
+  },
+  {
+    "name": "Onslow Youth Lacrosse Association",
+    "state": "NC",
+    "region": "Wilmington / Coastal NC",
+    "city": "Jacksonville",
+    "gender": "Boys & Girls",
+    "ageGroups": "Coed U7; boys U9-U15; girls U9/11 and U13/15",
+    "programType": "Rec League",
+    "websiteUrl": null,
+    "instagramHandle": null,
+    "instagramUrl": null,
+    "linktreeUrl": null,
+    "typicalCadence": "Spring ECYLL member club; Facebook is the main public channel.",
+    "active2027Events": []
+  },
+  {
+    "name": "Carolina Force Lacrosse",
+    "state": "NC",
+    "region": "Fayetteville / Sandhills",
+    "city": "Southern Pines",
+    "gender": "Boys & Girls",
+    "ageGroups": "Spring rec 1st-8th grade (8U-14U); ages 6-14 clinics",
+    "programType": "Club & Rec",
+    "websiteUrl": "https://carolinaforcelax.com/",
+    "instagramHandle": "@carolinaforcelax",
+    "instagramUrl": "https://www.instagram.com/carolinaforcelax/",
+    "linktreeUrl": null,
+    "typicalCadence": "Spring rec February-May; spring/summer travel tryouts in February; fall travel.",
+    "active2027Events": [
+      {
+        "name": "FREE Try Lacrosse Clinic",
+        "dates": "Saturday, January 23, 2027, 10 AM-1 PM; ages 6-14",
+        "deadline": null,
+        "venue": "Campbell House fields, Southern Pines",
+        "registrationUrl": "https://carolinaforcelax.com/",
+        "sourceUrl": "https://carolinaforcelax.com/"
+      },
+      {
+        "name": "Carolina Force Spring Rec 2027",
+        "dates": "Practices Mondays & Wednesdays Feb 22 - May 5; Saturday games Mar 6 - May 1; boys and girls 1st-8th grade",
+        "deadline": "Girls spring rec sign-up by Sunday, Feb 14 (per club Instagram post shown on site)",
+        "venue": "Southern Pines (National Athletic Village listed for rec)",
+        "registrationUrl": "https://carolinaforcelax.com/",
+        "sourceUrl": "https://carolinaforcelax.com/"
+      },
+      {
+        "name": "Carolina Force Spring/Summer Travel 2027 Tryouts",
+        "dates": "February 2027, details coming soon; boys and girls",
+        "deadline": null,
+        "venue": "Southern Pines",
+        "registrationUrl": "https://carolinaforcelax.com/",
+        "sourceUrl": "https://carolinaforcelax.com/"
+      }
+    ]
+  }
+]
