@@ -1,6 +1,105 @@
-import { clubs, clubsInRegion, allEvents, REGIONS, type RegionInfo, stats } from "./data";
+import { clubs, clubsInRegion, allEvents, clubLastVerified, REGIONS, type Club, type ClubEvent, type RegionInfo, stats } from "./data";
+import { formatVerifiedDate } from "./dates";
 
 export interface Faq { q: string; a: string }
+
+function present(value: string | null | undefined): string | null {
+  const text = value?.trim();
+  if (!text || text === "None") return null;
+  return text;
+}
+
+function joinList(items: string[]): string {
+  if (items.length <= 1) return items.join("");
+  if (items.length === 2) return `${items[0]} and ${items[1]}`;
+  return `${items.slice(0, -1).join(", ")}, and ${items[items.length - 1]}`;
+}
+
+function stateName(state: string | null | undefined): string | null {
+  if (state === "SC") return "South Carolina";
+  if (state === "NC") return "North Carolina";
+  return present(state);
+}
+
+function instagramHandle(handle: string | null | undefined): string | null {
+  const raw = present(handle);
+  if (!raw) return null;
+  return raw.startsWith("@") ? raw : `@${raw}`;
+}
+
+/** A 2027 listing is dated when the club published dates text. Years are never inferred. */
+export function isDated2027Event(event: ClubEvent): boolean {
+  return !!present(event.dates);
+}
+
+function endSentence(text: string): string {
+  return /[.!?]$/.test(text) ? text : `${text}.`;
+}
+
+function datedEventSentence(event: ClubEvent): string {
+  const dates = present(event.dates);
+  const venue = present(event.venue);
+  const deadline = present(event.deadline);
+  const registrationUrl = present(event.registrationUrl);
+  const when = dates ? endSentence(`${dates}${venue ? ` at ${venue}` : ""}`) : venue ? endSentence(`Venue: ${venue}`) : "";
+  const parts = [`${event.name}: ${when}`.trim()];
+  if (deadline) parts.push(`Registration: ${endSentence(deadline)}`);
+  if (registrationUrl) parts.push(`Registration link: ${registrationUrl}.`);
+  return parts.join(" ");
+}
+
+function tryoutAnswer(club: Club, formattedDate: string): string {
+  const dated = club.active2027Events.filter(isDated2027Event);
+  if (dated.length === 0) {
+    const cadence = present(club.typicalCadence) || "Typical timing is not listed";
+    const cadenceSentence = /[.!?]$/.test(cadence) ? cadence : `${cadence}.`;
+    return `No 2027 tryout date has been announced as of ${formattedDate}. Typical timing: ${cadenceSentence} No date is guessed.`;
+  }
+  return `${dated.map(datedEventSentence).join(" ")} Verified ${formattedDate}.`;
+}
+
+function whoCanPlayAnswer(club: Club): string {
+  const type = present(club.programType);
+  const city = present(club.city);
+  const state = stateName(club.state);
+  const gender = present(club.gender);
+  const ages = present(club.ageGroups);
+  const place = city && state ? `${city}, ${state}` : city || state;
+
+  let sentence = club.name;
+  sentence += type ? ` is a ${type}` : " is a youth lacrosse program";
+  if (place) sentence += ` in ${place}`;
+  if (gender) sentence += ` for ${gender}`;
+  sentence += ".";
+  if (ages) sentence += ` Ages: ${ages}.`;
+  return sentence;
+}
+
+function contactAnswer(club: Club): string {
+  const website = present(club.websiteUrl);
+  const registrationUrls = Array.from(
+    new Set(club.active2027Events.map((e) => present(e.registrationUrl)).filter((u): u is string => !!u)),
+  );
+  const handle = instagramHandle(club.instagramHandle);
+  const parts: string[] = [];
+  if (website) parts.push(`the official website ${website}`);
+  if (registrationUrls.length === 1) parts.push(`registration at ${registrationUrls[0]}`);
+  if (registrationUrls.length > 1) parts.push(`registration at ${joinList(registrationUrls)}`);
+  if (handle) parts.push(`Instagram ${handle}`);
+  if (parts.length === 0) {
+    return `No official website, registration link, or Instagram handle is listed for ${club.name} yet. Always confirm details directly with the club.`;
+  }
+  return `You can register or contact ${club.name} through ${joinList(parts)}. Always confirm details directly with the club.`;
+}
+
+export function clubFaqs(club: Club): Faq[] {
+  const formattedDate = formatVerifiedDate(clubLastVerified(club));
+  return [
+    { q: `When are ${club.name} 2027 tryouts?`, a: tryoutAnswer(club, formattedDate) },
+    { q: `Who can play for ${club.name}?`, a: whoCanPlayAnswer(club) },
+    { q: `How do I register or contact ${club.name}?`, a: contactAnswer(club) },
+  ];
+}
 
 function list(names: string[]) {
   if (names.length <= 1) return names.join("");
@@ -29,7 +128,7 @@ export function regionFaqs(region: RegionInfo): Faq[] {
     {
       q: `Where can kids play youth lacrosse ${where}?`,
       a: rc.length
-        ? `Carolinas Youth Lax tracks ${rc.length} youth lacrosse ${rc.length === 1 ? "program" : "programs"} in the ${region.name} region: ${list(clubSummary(region.name))}.`
+        ? `Carolinas Lax tracks ${rc.length} youth lacrosse ${rc.length === 1 ? "program" : "programs"} in the ${region.name} region: ${list(clubSummary(region.name))}.`
         : `No programs are listed for this region yet.`,
     },
     {
@@ -85,7 +184,7 @@ export function homeFaqs(): Faq[] {
         ...tryouts("Raleigh-Durham / Triangle").map(fmt),
         ...summerCadence(clt),
         ...summerCadence(rdu),
-        "Where a club has not published a 2027 date, Carolinas Youth Lax lists it as a watch item rather than guessing a date.",
+        "Where a club has not published a 2027 date, Carolinas Lax lists it as a watch item rather than guessing a date.",
       ].join(" "),
     },
     {
@@ -95,7 +194,7 @@ export function homeFaqs(): Faq[] {
         : "See the LoCo Lax listing for current registration details.",
     },
     {
-      q: "How many youth lacrosse clubs does Carolinas Youth Lax track?",
+      q: "How many youth lacrosse clubs does Carolinas Lax track?",
       a: `${stats.clubs} verified clubs, rec leagues, and youth programs (${stats.sc} in South Carolina and ${stats.nc} in North Carolina) across ${stats.regions} regions, with ${stats.instagram} verified Instagram accounts and ${stats.events} dated or announced 2026–2027 events.`,
     },
     {
@@ -109,6 +208,16 @@ export function faqJsonLd(faqs: Faq[]) {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  };
+}
+
+export function clubFaqJsonLd(faqs: Faq[], lastVerified: string, organizationId: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    dateModified: lastVerified,
+    about: { "@id": organizationId },
     mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
   };
 }

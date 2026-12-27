@@ -3,7 +3,7 @@ export default function NotFound() {
   return (
     <div className="container section">
       <h1>Page not found</h1>
-      <p><Link href="/">Back to Carolinas Youth Lax</Link></p>
+      <p><Link href="/">Back to Carolinas Lax</Link></p>
     </div>
   );
 }

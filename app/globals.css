@@ -151,6 +151,10 @@ h3 { font-size: 1.05rem; }
 .faq-item summary { cursor: pointer; }
 .faq-item summary h3 { display: inline; font-size: 1rem; }
 .faq-item p { margin: 0.5rem 0 0.2rem; font-size: 0.93rem; color: #2d4038; }
+.quick-answers-head { display: flex; align-items: baseline; gap: 0.8rem; flex-wrap: wrap; }
+.quick-answers-head h2 { margin: 0; }
+.quick-answers-head p { margin: 0; font-size: 0.9rem; }
+.faq-item h3 { margin: 0; font-size: 1rem; }
 
 /* Forms */
 .submit-form { display: grid; grid-template-columns: 1fr; gap: 0.7rem; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; margin-top: 0.8rem; }

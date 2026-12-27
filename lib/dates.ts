@@ -80,3 +80,10 @@ export function formatIso(isoDate: string): string {
   const d = new Date(isoDate + "T12:00:00Z");
   return d.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 }
+
+/** Long-form date for "Last verified" copy, e.g. "December 27, 2026". */
+export function formatVerifiedDate(isoDate: string): string {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) return isoDate;
+  const d = new Date(isoDate + "T12:00:00Z");
+  return d.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+}

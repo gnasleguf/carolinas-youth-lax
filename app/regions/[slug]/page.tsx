@@ -57,14 +57,14 @@ export default async function RegionPage({ params }: { params: Promise<{ slug: s
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Carolinas Youth Lax", item: site },
+          { "@type": "ListItem", position: 1, name: "Carolinas Lax", item: site },
           { "@type": "ListItem", position: 2, name: region.name, item: `${site}/regions/${region.slug}` },
         ],
       }} />
 
       <section className="hero">
         <div className="container">
-          <nav className="crumbs" aria-label="Breadcrumb"><Link href="/">Carolinas Youth Lax</Link> <span aria-hidden="true">/</span> <span>{region.name}</span></nav>
+          <nav className="crumbs" aria-label="Breadcrumb"><Link href="/">Carolinas Lax</Link> <span aria-hidden="true">/</span> <span>{region.name}</span></nav>
           <p className="eyebrow">{region.state === "SC" ? "South Carolina" : region.state === "NC" ? "North Carolina" : "South Carolina & North Carolina"}</p>
           <h1>Youth lacrosse in {region.name}</h1>
           <p className="lede">

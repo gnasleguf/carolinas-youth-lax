@@ -5,7 +5,7 @@ export function orgJsonLd(c: Club, site: string) {
   const sameAs = [c.websiteUrl, c.instagramUrl, c.linktreeUrl].filter(Boolean);
   return {
     "@type": "SportsOrganization",
-    "@id": `${site}/#club-${slugify(c.name)}`,
+    "@id": `${site}/clubs/${slugify(c.name)}#organization`,
     name: c.name,
     sport: "Lacrosse",
     ...(c.websiteUrl ? { url: c.websiteUrl } : {}),

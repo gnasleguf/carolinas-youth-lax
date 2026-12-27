@@ -6,8 +6,8 @@ export function GET() {
   const site = getSiteUrl();
   const events = allEvents();
   const lines: string[] = [];
-  lines.push("# Carolinas Youth Lax", "");
-  lines.push("> Carolinas Youth Lax is a directory of youth lacrosse clubs, rec leagues, tryouts, and registration deadlines across South Carolina and North Carolina. It tracks " + stats.clubs + " verified programs (" + stats.sc + " in SC, " + stats.nc + " in NC) across " + stats.regions + " regions, " + stats.instagram + " verified Instagram accounts, and " + stats.events + " announced 2026–2027 events.", "");
+  lines.push("# Carolinas Lax", "");
+  lines.push("> Carolinas Lax is a directory of youth lacrosse clubs, rec leagues, tryouts, and registration deadlines across South Carolina and North Carolina. It tracks " + stats.clubs + " verified programs (" + stats.sc + " in SC, " + stats.nc + " in NC) across " + stats.regions + " regions, " + stats.instagram + " verified Instagram accounts, and " + stats.events + " announced 2026–2027 events.", "");
   lines.push("Dates are reproduced as published by each club. When a club has only a seasonal or typical window, it is labeled \"Watch / Expected Window\" and no date is inferred. Always confirm details with the club.", "");
   lines.push("## Main pages", "");
   lines.push(`- [Home: deadlines, tryouts, clubs, FAQ](${site}/)`);
@@ -34,6 +34,6 @@ export function GET() {
   }
   lines.push("## Announced 2026–2027 events (summary)", "");
   for (const e of events) lines.push(`- ${e.state} · ${e.region} · ${e.clubName}: ${e.name} — ${e.dates}`);
-  lines.push("", "## Publisher", "", "Carolinas Youth Lax is operated by Birdsong Holdings LLC.", "");
+  lines.push("", "## Publisher", "", "Carolinas Lax is operated by Birdsong Holdings LLC.", "");
   return new Response(lines.join("\n"), { headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" } });
 }
