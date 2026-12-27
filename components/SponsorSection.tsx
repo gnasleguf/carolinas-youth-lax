@@ -36,7 +36,7 @@ export default function SponsorSection({ stripeUrl }: { stripeUrl: string | null
     <section className="section sponsor" id="sponsor" aria-labelledby="sponsor-title">
       <div className="sponsor-card">
         <p className="eyebrow">Sponsorship</p>
-        <h2 id="sponsor-title">Sponsor Carolinas Youth Lax</h2>
+        <h2 id="sponsor-title">Sponsor Carolinas Lax</h2>
         <p>
           Reach lacrosse families across South Carolina and North Carolina while they plan tryouts, seasons, and camps.
           Local clubs, camps, trainers, and gear shops can sponsor a featured placement — clearly labeled as sponsored — in the deadline alert and directory.
@@ -51,7 +51,7 @@ export default function SponsorSection({ stripeUrl }: { stripeUrl: string | null
         ) : (
           <button className="btn btn-accent" onClick={() => setOpen(true)}>Ask about sponsorship</button>
         )}
-        <p className="fine">Sponsored by local partners. Carolinas Youth Lax is operated by Birdsong Holdings LLC. Listings are never paid to change dates or facts.</p>
+        <p className="fine">Sponsored by local partners. Carolinas Lax is operated by Birdsong Holdings LLC. Listings are never paid to change dates or facts.</p>
       </div>
 
       {open && (

@@ -8,9 +8,9 @@ export default function SiteHeader() {
         <div className="header-nl">
           <NewsletterForm source="header" />
         </div>
-        <Link href="/" className="brand" aria-label="Carolinas Youth Lax home">
+        <Link href="/" className="brand" aria-label="Carolinas Lax home">
           <span className="brand-mark" aria-hidden="true">🥍</span>
-          <span>Carolinas Youth Lax</span>
+          <span>Carolinas Lax</span>
         </Link>
         <nav className="header-nav" aria-label="Main">
           <Link href="/#deadlines">Deadlines</Link>

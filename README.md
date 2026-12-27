@@ -1,4 +1,4 @@
-# Carolinas Youth Lax
+# Carolinas Lax
 
 Directory of youth lacrosse clubs, rec leagues, tryouts, and registration deadlines across South Carolina and North Carolina.
 
@@ -38,7 +38,7 @@ npm start
 | Variable | Required | Purpose |
 | --- | --- | --- |
 | `NEXT_PUBLIC_STRIPE_SPONSOR_URL` | No | Stripe Payment Link (or other checkout URL) for the **Become a sponsor** button. If this is unset, the Sponsorship section shows an inquiry form instead. |
-| `NEXT_PUBLIC_SITE_URL` | No | Canonical site URL used by metadata, sitemap, robots, and JSON-LD. On Vercel this falls back to `VERCEL_PROJECT_PRODUCTION_URL`, then `https://carolinas-youth-lax.vercel.app`. |
+| `NEXT_PUBLIC_SITE_URL` | No | Canonical site URL used by metadata, sitemap, robots, and JSON-LD. On Vercel this falls back to `VERCEL_PROJECT_PRODUCTION_URL`, then `https://www.carolinaslax.com`. |
 
 Example `.env.local`:
 

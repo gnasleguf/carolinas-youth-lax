@@ -15,7 +15,7 @@ export interface Club {
   region: string;
   city: string;
   gender: string;
-  ageGroups: string;
+  ageGroups: string | null;
   programType: string;
   websiteUrl: string | null;
   instagramHandle: string | null;
@@ -23,7 +23,12 @@ export interface Club {
   linktreeUrl: string | null;
   typicalCadence: string;
   active2027Events: ClubEvent[];
+  /** ISO date (YYYY-MM-DD) when this club's listing was last checked against its sources. */
+  lastVerified?: string | null;
 }
+
+/** Default verification date used when a club record in data/clubs.json has no lastVerified. */
+export const DEFAULT_LAST_VERIFIED = "2026-12-27";
 
 export interface RegionInfo {
   name: string;
@@ -49,7 +54,16 @@ export const REGIONS: RegionInfo[] = [
   { name: "Statewide NC", slug: "statewide-nc", state: "NC", shortName: "Statewide NC", places: "North Carolina statewide leagues" },
 ];
 
-export const clubs: Club[] = clubsJson as Club[];
+function normalizeClub(raw: Club): Club {
+  const verified = raw.lastVerified?.trim();
+  return { ...raw, lastVerified: verified || DEFAULT_LAST_VERIFIED };
+}
+
+export const clubs: Club[] = (clubsJson as Club[]).map(normalizeClub);
+
+export function clubLastVerified(club: Club): string {
+  return club.lastVerified?.trim() || DEFAULT_LAST_VERIFIED;
+}
 
 export function regionBySlug(slug: string) {
   return REGIONS.find((r) => r.slug === slug);
@@ -105,7 +119,7 @@ export interface WatchCard {
   city: string;
   gender: string;
   programType: string;
-  ageGroups: string;
+  ageGroups: string | null;
   instagramHandle: string | null;
   instagramUrl: string | null;
   websiteUrl: string | null;
@@ -275,5 +289,5 @@ export function getSiteUrl() {
   if (explicit) return explicit.replace(/\/$/, "");
   const prod = process.env.VERCEL_PROJECT_PRODUCTION_URL;
   if (prod) return `https://${prod}`;
-  return "https://carolinas-youth-lax.vercel.app";
+  return "https://www.carolinaslax.com";
 }

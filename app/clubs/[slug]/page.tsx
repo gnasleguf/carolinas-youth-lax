@@ -6,6 +6,7 @@ import JsonLd from "@/components/JsonLd";
 import {
   allEvents,
   clubBySlug,
+  clubLastVerified,
   clubs,
   clubsInRegion,
   getSiteUrl,
@@ -16,7 +17,8 @@ import {
   type Club,
   type FlatEvent,
 } from "@/lib/data";
-import { formatIso, todayInEastern } from "@/lib/dates";
+import { formatIso, formatVerifiedDate, todayInEastern } from "@/lib/dates";
+import { clubFaqJsonLd, clubFaqs } from "@/lib/faq";
 import { eventJsonLd, orgJsonLd } from "@/lib/schema";
 
 export const dynamicParams = false;
@@ -87,6 +89,10 @@ export default async function ClubPage({ params }: { params: Promise<{ slug: str
   const others = clubsInRegion(club.region).filter((c) => c.name !== club.name);
   const site = getSiteUrl();
   const clubPath = `${site}/clubs/${slug}`;
+  const organizationId = `${clubPath}#organization`;
+  const lastVerified = clubLastVerified(club);
+  const verifiedLabel = formatVerifiedDate(lastVerified);
+  const faqs = clubFaqs(club);
   const registrationUrls = Array.from(
     new Set(club.active2027Events.map((e) => e.registrationUrl).filter((u): u is string => !!u && u !== "None")),
   );
@@ -94,6 +100,7 @@ export default async function ClubPage({ params }: { params: Promise<{ slug: str
   return (
     <>
       <JsonLd data={{ "@context": "https://schema.org", ...orgJsonLd(club, site) }} />
+      <JsonLd data={clubFaqJsonLd(faqs, lastVerified, organizationId)} />
       {events.map((e) => (
         <JsonLd key={e.id} data={{ "@context": "https://schema.org", ...eventJsonLd(e, site) }} />
       ))}
@@ -102,7 +109,7 @@ export default async function ClubPage({ params }: { params: Promise<{ slug: str
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Carolinas Youth Lax", item: site },
+            { "@type": "ListItem", position: 1, name: "Carolinas Lax", item: site },
             { "@type": "ListItem", position: 2, name: club.region, item: `${site}/regions/${rSlug}` },
             { "@type": "ListItem", position: 3, name: club.name, item: clubPath },
           ],
@@ -112,7 +119,7 @@ export default async function ClubPage({ params }: { params: Promise<{ slug: str
       <section className="hero">
         <div className="container">
           <nav className="crumbs" aria-label="Breadcrumb">
-            <Link href="/">Carolinas Youth Lax</Link> <span aria-hidden="true">/</span>{" "}
+            <Link href="/">Carolinas Lax</Link> <span aria-hidden="true">/</span>{" "}
             {region ? <Link href={`/regions/${region.slug}`}>{region.name}</Link> : <span>{club.region}</span>}{" "}
             <span aria-hidden="true">/</span> <span>{club.name}</span>
           </nav>
@@ -133,6 +140,21 @@ export default async function ClubPage({ params }: { params: Promise<{ slug: str
       </section>
 
       <div className="container">
+        <section className="section faq" aria-labelledby="quick-answers-title">
+          <div className="quick-answers-head">
+            <h2 id="quick-answers-title">Quick answers</h2>
+            <p className="muted">Last verified: {verifiedLabel}</p>
+          </div>
+          <div className="faq-list">
+            {faqs.map((f) => (
+              <article key={f.q} className="faq-item">
+                <h3>{f.q}</h3>
+                <p>{f.a}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
         <section className="section" aria-labelledby="club-events-title">
           <h2 id="club-events-title">2026–2027 tryouts, deadlines &amp; schedule</h2>
           {events.length > 0 ? (

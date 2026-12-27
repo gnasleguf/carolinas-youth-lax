@@ -22,7 +22,8 @@ export default function HomePage() {
 
   return (
     <>
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: "Carolinas Youth Lax", url: site, description: "Youth lacrosse tryouts, registration deadlines, clubs, and Instagram watchlist for South Carolina and North Carolina." }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: "Carolinas Lax", url: site, description: "Youth lacrosse tryouts, registration deadlines, clubs, and Instagram watchlist for South Carolina and North Carolina." }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "Organization", name: "Carolinas Lax", url: site, description: "Youth lacrosse tryouts, registration deadlines, clubs, and Instagram watchlist for South Carolina and North Carolina." }} />
       <JsonLd data={orgListJsonLd(clubs, site)} />
       <JsonLd data={eventListJsonLd(events, site)} />
       <JsonLd data={faqJsonLd(faqs)} />
