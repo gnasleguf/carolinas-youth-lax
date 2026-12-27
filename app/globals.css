@@ -155,6 +155,7 @@ h3 { font-size: 1.05rem; }
 .quick-answers-head h2 { margin: 0; }
 .quick-answers-head p { margin: 0; font-size: 0.9rem; }
 .faq-item h3 { margin: 0; font-size: 1rem; }
+.faq-item h3, .faq-item p { overflow-wrap: anywhere; }
 
 /* Forms */
 .submit-form { display: grid; grid-template-columns: 1fr; gap: 0.7rem; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; margin-top: 0.8rem; }
