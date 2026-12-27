@@ -8,6 +8,7 @@ The site includes:
 - 44 Instagram handles
 - 44 dated 2026–2027 events
 - 13 regional SEO landing pages under `/regions/[slug]`
+- 66 individual club SEO pages under `/clubs/[slug]`
 - `/sitemap.xml`, `/robots.txt`, and `/llms.txt`
 - JSON-LD schema for the site, clubs, events, FAQs, and breadcrumbs
 - Newsletter capture in the top-left header and on the second club/event card click

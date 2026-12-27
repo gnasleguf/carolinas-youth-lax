@@ -60,6 +60,9 @@ export function regionSlug(name: string) {
 export function clubsInRegion(name: string) {
   return clubs.filter((c) => c.region === name);
 }
+export function clubBySlug(slug: string) {
+  return clubs.find((c) => slugify(c.name) === slug);
+}
 
 export function slugify(s: string) {
   return s.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");

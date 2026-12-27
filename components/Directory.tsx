@@ -2,7 +2,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import type { Club, FlatEvent, WatchCard } from "@/lib/data";
-import { REGIONS } from "@/lib/data";
+import { REGIONS, slugify } from "@/lib/data";
 
 type Tab = "deadlines" | "clubs";
 
@@ -50,7 +50,7 @@ export function EventCard({ e, today }: { e: FlatEvent; today: string }) {
       </div>
       <h3>{e.name}</h3>
       <p className="club-line">
-        <a href={`#club-${e.clubSlug}`}>{e.clubName}</a> · {e.city}
+        <Link href={`/clubs/${e.clubSlug}`}>{e.clubName}</Link> · {e.city}
       </p>
       <dl className="facts">
         <div><dt>When</dt><dd>{e.dates}</dd></div>
@@ -74,7 +74,7 @@ export function WatchCardView({ w }: { w: WatchCard }) {
         <span className="badge watch-badge">Watch / Expected Window</span>
         {w.featured && <span className="badge featured-badge">Islanders LC</span>}
       </div>
-      <h3>{w.clubName}</h3>
+      <h3><Link href={`/clubs/${w.clubSlug}`}>{w.clubName}</Link></h3>
       <p className="club-line">{w.city} · {w.gender} · {w.programType}</p>
       <p className="ages">{w.ageGroups}</p>
       <p className="cadence"><strong>Typical timing:</strong> {w.typicalCadence}</p>
@@ -91,13 +91,13 @@ export function WatchCardView({ w }: { w: WatchCard }) {
 
 export function ClubCard({ c }: { c: Club }) {
   return (
-    <article className="card club-card" data-track-card id={`club-${c.name.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`}>
+    <article className="card club-card" data-track-card id={`club-${slugify(c.name)}`}>
       <div className="card-top">
         <span className={`badge state state-${c.state.toLowerCase()}`}>{c.state}</span>
         <span className="badge">{c.programType}</span>
         <span className="badge">{c.gender}</span>
       </div>
-      <h3>{c.name}</h3>
+      <h3><Link href={`/clubs/${slugify(c.name)}`}>{c.name}</Link></h3>
       <p className="club-line">{c.city}</p>
       <p className="ages"><strong>Ages:</strong> {c.ageGroups}</p>
       <p className="cadence"><strong>Typical timing:</strong> {c.typicalCadence}</p>
