@@ -33,6 +33,8 @@ npm run build
 npm start
 ```
 
+`npm run build` runs `check:schema` first. That script inspects every generated `SportsEvent` across all 66 clubs and fails if a `startDate` is in the past while a later event date exists, or if a date is not valid ISO-8601.
+
 ## Environment variables
 
 | Variable | Required | Purpose |
@@ -67,3 +69,4 @@ Newsletter signups and listing/sponsorship inquiries are accepted by `/api/subsc
 - `components/` — directory UI, newsletter capture, second-click modal, sponsorship
 - `data/clubs.json` — club, Instagram, and 2026–2027 event records
 - `lib/` — data helpers, date parsing, FAQ copy, and JSON-LD builders
+- `scripts/check-sports-events.ts` — build-time guard for stale or invalid `SportsEvent` dates

@@ -19,7 +19,7 @@ import {
 } from "@/lib/data";
 import { formatIso, formatVerifiedDate, todayInEastern } from "@/lib/dates";
 import { clubFaqJsonLd, clubFaqs } from "@/lib/faq";
-import { eventJsonLd, orgJsonLd } from "@/lib/schema";
+import { eventJsonLdNodes, orgJsonLd } from "@/lib/schema";
 
 export const dynamicParams = false;
 
@@ -101,9 +101,11 @@ export default async function ClubPage({ params }: { params: Promise<{ slug: str
     <>
       <JsonLd data={{ "@context": "https://schema.org", ...orgJsonLd(club, site) }} />
       <JsonLd data={clubFaqJsonLd(faqs, lastVerified, organizationId)} />
-      {events.map((e) => (
-        <JsonLd key={e.id} data={{ "@context": "https://schema.org", ...eventJsonLd(e, site) }} />
-      ))}
+      {events.flatMap((e) =>
+        eventJsonLdNodes(e, site).map((node, i) => (
+          <JsonLd key={`${e.id}-${node.startDate ?? "undated"}-${i}`} data={{ "@context": "https://schema.org", ...node }} />
+        )),
+      )}
       <JsonLd
         data={{
           "@context": "https://schema.org",

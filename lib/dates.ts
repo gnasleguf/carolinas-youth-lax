@@ -70,6 +70,57 @@ export function todayInEastern(): string {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 }
 
+/** Dates that appear only as a social-post, graphic, or announcement note, not as the event itself. */
+export function isNonEventReferenceDate(text: string, found: FoundDate): boolean {
+  const around = text.slice(Math.max(0, found.pos - 60), Math.min(text.length, found.pos + Math.max(found.text.length, 24) + 60));
+  return /instagram|facebook|tiktok|social media|\bgraphic\b|\bposted\b|announced|announcement/i.test(around);
+}
+
+/** America/New_York UTC offset for a local civil date, e.g. "-05:00" or "-04:00". */
+export function easternOffset(isoDate: string, hour = 12, minute = 0): string {
+  const hh = String(hour).padStart(2, "0");
+  const mm = String(minute).padStart(2, "0");
+  for (const offset of ["-05:00", "-04:00"] as const) {
+    const instant = new Date(`${isoDate}T${hh}:${mm}:00${offset}`);
+    const local = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/New_York",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+      hourCycle: "h23",
+    }).format(instant);
+    if (local.startsWith(isoDate) && local.includes(`${hh}:${mm}`)) return offset;
+  }
+  return "-05:00";
+}
+
+export function easternDateTime(isoDate: string, hour: number, minute: number): string {
+  const hh = String(hour).padStart(2, "0");
+  const mm = String(minute).padStart(2, "0");
+  return `${isoDate}T${hh}:${mm}:00${easternOffset(isoDate, hour, minute)}`;
+}
+
+export function datePart(isoOrDateTime: string): string {
+  return isoOrDateTime.slice(0, 10);
+}
+
+export function isIsoDateOrDateTime(value: string): boolean {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(value)) {
+    const [y, m, d] = value.split("-").map(Number);
+    const dt = new Date(Date.UTC(y, m - 1, d));
+    return dt.getUTCFullYear() === y && dt.getUTCMonth() === m - 1 && dt.getUTCDate() === d;
+  }
+  const m = value.match(/^(\d{4}-\d{2}-\d{2})T(\d{2}):(\d{2}):(\d{2})([+-]\d{2}:\d{2})$/);
+  if (!m) return false;
+  if (!isIsoDateOrDateTime(m[1])) return false;
+  const hour = Number(m[2]);
+  const minute = Number(m[3]);
+  const second = Number(m[4]);
+  return hour <= 23 && minute <= 59 && second <= 59;
+}
+
 export function daysBetween(fromIso: string, toIso: string): number {
   const a = Date.UTC(+fromIso.slice(0, 4), +fromIso.slice(5, 7) - 1, +fromIso.slice(8, 10));
   const b = Date.UTC(+toIso.slice(0, 4), +toIso.slice(5, 7) - 1, +toIso.slice(8, 10));
