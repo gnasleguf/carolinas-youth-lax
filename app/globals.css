@@ -124,8 +124,8 @@ h3 { font-size: 1.05rem; }
 .watch-notice p { margin: 0; }
 .ages, .cadence { margin: 0; font-size: 0.88rem; }
 .facts { margin: 0.2rem 0 0; display: grid; gap: 0.3rem; }
-.facts div { display: grid; grid-template-columns: 84px 1fr; gap: 0.4rem; font-size: 0.88rem; }
-.facts dt { font-weight: 700; color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; padding-top: 0.1rem; }
+.facts div { display: grid; grid-template-columns: 7.75rem 1fr; gap: 0.4rem; font-size: 0.88rem; }
+.facts dt { font-weight: 700; color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; padding-top: 0.1rem; white-space: nowrap; }
 .facts dd { margin: 0; }
 .mini-events { margin: 0.2rem 0 0; padding-left: 1.1rem; font-size: 0.84rem; }
 .card-links { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: auto; padding-top: 0.5rem; }

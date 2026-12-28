@@ -11,8 +11,25 @@
     "instagramHandle": "@islanders_lc",
     "instagramUrl": "https://www.instagram.com/islanders_lc/",
     "linktreeUrl": null,
-    "typicalCadence": "Summer tryouts held in January at Clarke Academy, James Island (Summer 2026 tryout was Saturday, January 17); free K-5th grade open houses in early September. No Summer 2027 tryout date found announced as of Dec 27, 2026.",
-    "active2027Events": []
+    "typicalCadence": "Summer/spring tryouts held in January at Clarke Academy, James Island (Summer 2026 tryout was Saturday, January 17). 2027 tryouts are posted: boys Saturday, January 9, 2027 and girls Saturday, January 23, 2027, per the USA Lacrosse registration page linked from @islanders_lc. A November 28, 2026 Instagram graphic listed Saturday, January 9 for both boys and girls.",
+    "active2027Events": [
+      {
+        "name": "Islanders 2027 Tryouts - Boys",
+        "dates": "Saturday, January 9, 2027, 9:00 AM-12:00 PM. 9:00-10:00 AM for grad years 2039-2033; 10:15-10:30 AM player/parent meeting; 10:30-11:45 AM for grad years 2032-2028",
+        "deadline": "Tryout registration closes Friday, January 1, 2027 for boys; $50. A $15 discount applied if purchased by 12/12/2026",
+        "venue": "Clarke Academy, 1929 N Grimball Rd, Charleston, SC 29412",
+        "registrationUrl": "https://account.usalacrosse.com/event/view/45d6f72d-50a3-4e98-9076-522881afdf1c",
+        "sourceUrl": "https://account.usalacrosse.com/event/view/45d6f72d-50a3-4e98-9076-522881afdf1c"
+      },
+      {
+        "name": "Islanders 2027 Tryouts - Girls",
+        "dates": "Saturday, January 23, 2027, 9:00 AM-12:00 PM, per the USA Lacrosse registration page (boys January 9, girls January 23). A November 28, 2026 Instagram post said Saturday, January 9 for both boys and girls",
+        "deadline": "Tryout registration closes Friday, January 8, 2027 for girls; $50. A $15 discount applied if purchased by 12/12/2026",
+        "venue": "Clarke Academy, 1929 N Grimball Rd, Charleston, SC 29412",
+        "registrationUrl": "https://account.usalacrosse.com/event/view/45d6f72d-50a3-4e98-9076-522881afdf1c",
+        "sourceUrl": "https://account.usalacrosse.com/event/view/45d6f72d-50a3-4e98-9076-522881afdf1c"
+      }
+    ]
   },
   {
     "name": "Sweetlax Loggerheads (Charleston Loggerheads)",
@@ -59,6 +76,22 @@
         "venue": "Park West Recreation Multipurpose Field, Mount Pleasant, SC 29466",
         "registrationUrl": "http://charlestonelitelacrosse.leagueapps.com/clubteams/5248721-2027-charleston-elite-tryout",
         "sourceUrl": "http://charlestonelitelacrosse.leagueapps.com/clubteams/5248721-2027-charleston-elite-tryout"
+      },
+      {
+        "name": "2027 Charleston Elite Box Lacrosse",
+        "dates": "Sundays, January 10, 17, 24 & 31, 2027. LeagueApps lists times as 2035-2038 1:00-2:00 PM and 2031-2034 2:00-3:00 PM",
+        "deadline": "Registration Dec 2, 2026 - Jan 31, 2027; $150 per player",
+        "venue": "Danny Jones Rink, 1455 Monitor St, North Charleston, SC 29405",
+        "registrationUrl": "http://charlestonelitelacrosse.leagueapps.com/clubteams/5249574-2027-charleston-elite-box-lacrosse",
+        "sourceUrl": "https://charlestonelitelacrosse.com/box/"
+      },
+      {
+        "name": "Charleston Elite x Can't Stop Training Lacrosse Academy",
+        "dates": "Tuesdays, January 5 - February 23, 2027; boys grades 3-8",
+        "deadline": "Registration Dec 3, 2026 - Feb 23, 2027; $250/month (4 sessions per month)",
+        "venue": "Mount Pleasant, SC",
+        "registrationUrl": "http://charlestonelitelacrosse.leagueapps.com/events/5250716-4-sessions-per-month",
+        "sourceUrl": "https://www.instagram.com/charlestonelitelacrosse/p/DgvDouWFGQq/"
       }
     ]
   },
@@ -552,6 +585,14 @@
         "venue": "South Charlotte, Fort Mill, Lake Norman, Indian Land",
         "registrationUrl": "https://clalax.com/",
         "sourceUrl": "https://clalax.com/"
+      },
+      {
+        "name": "CLA Spring Break Camp",
+        "dates": "March 29 - April 1, 2027, 9:00 AM-noon daily; boys and girls K-5",
+        "deadline": "$250 plus applicable checkout fees",
+        "venue": "Elon Park, synthetic fields 3 and 4",
+        "registrationUrl": "https://clalax.com/programs/spring-break-camp",
+        "sourceUrl": "https://clalax.com/programs/spring-break-camp"
       }
     ]
   },
@@ -575,6 +616,14 @@
         "deadline": "$250 early bird; $300 beginning Jan 16",
         "venue": "Prosperity Athletic Club and/or Huntersville Athletic Park",
         "registrationUrl": "https://carolinaminerslax.com/",
+        "sourceUrl": "https://carolinaminerslax.com/"
+      },
+      {
+        "name": "Lady Miners Tryouts",
+        "dates": "Sunday, January 17, 2027, 11:00 AM-12:30 PM; girls. Club site lists eligibility as grad years 2028-2036; the LeagueApps title says girls 2028 to 2037",
+        "deadline": "Free; pre-registration required",
+        "venue": "R.C. Bradford Park, Huntersville, NC",
+        "registrationUrl": "https://carolinaminers.leagueapps.com/clubteams/5243187-lady-miners-tryouts-girls-2028-to-2037",
         "sourceUrl": "https://carolinaminerslax.com/"
       }
     ]
@@ -1370,6 +1419,14 @@
         "dates": "February 2027, details coming soon; boys and girls",
         "deadline": null,
         "venue": "Southern Pines",
+        "registrationUrl": "https://carolinaforcelax.com/",
+        "sourceUrl": "https://carolinaforcelax.com/"
+      },
+      {
+        "name": "PLL Play Girls League Spring 2027",
+        "dates": "Spring 2027; girls grades 2-7; details coming soon",
+        "deadline": null,
+        "venue": null,
         "registrationUrl": "https://carolinaforcelax.com/",
         "sourceUrl": "https://carolinaforcelax.com/"
       }
