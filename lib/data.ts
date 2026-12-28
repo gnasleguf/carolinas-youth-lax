@@ -28,7 +28,7 @@ export interface Club {
 }
 
 /** Default verification date used when a club record in data/clubs.json has no lastVerified. */
-export const DEFAULT_LAST_VERIFIED = "2026-12-27";
+export const DEFAULT_LAST_VERIFIED = "2026-12-28";
 
 export interface RegionInfo {
   name: string;
