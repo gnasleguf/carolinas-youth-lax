@@ -1,5 +1,53 @@
 import type { Club, FlatEvent } from "./data";
 import { slugify } from "./data";
+
+export function siteOrganizationId(site: string) {
+  return `${site}/#organization`;
+}
+
+export function sitePublisherRef(site: string) {
+  return { "@id": siteOrganizationId(site) };
+}
+
+/** Site-wide Organization node for Carolinas Lax. Not used as publisher/organizer of club SportsOrganization or SportsEvent nodes. */
+export function siteOrganizationJsonLd(site: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": siteOrganizationId(site),
+    name: "Carolinas Lax",
+    url: site,
+    description: "Youth lacrosse tryouts, registration deadlines, clubs, and Instagram watchlist for South Carolina and North Carolina.",
+    areaServed: [
+      { "@type": "AdministrativeArea", name: "South Carolina" },
+      { "@type": "AdministrativeArea", name: "North Carolina" },
+    ],
+    knowsAbout: ["youth lacrosse", "lacrosse tryouts", "rec lacrosse leagues"],
+    publishingPrinciples: `${site}/about#methodology`,
+  };
+}
+
+export function siteWebsiteJsonLd(site: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Carolinas Lax",
+    url: site,
+    description: "Youth lacrosse tryouts, registration deadlines, clubs, and Instagram watchlist for South Carolina and North Carolina.",
+    publisher: sitePublisherRef(site),
+  };
+}
+
+export function aboutPageJsonLd(site: string, name: string, description: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    name,
+    url: `${site}/about`,
+    description,
+    mainEntity: sitePublisherRef(site),
+  };
+}
 import {
   datePart,
   daysBetween,

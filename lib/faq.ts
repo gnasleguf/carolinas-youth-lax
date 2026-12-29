@@ -1,5 +1,6 @@
-import { clubs, clubsInRegion, allEvents, clubLastVerified, REGIONS, type Club, type ClubEvent, type RegionInfo, stats } from "./data";
+import { clubs, clubsInRegion, allEvents, clubLastVerified, getSiteUrl, REGIONS, type Club, type ClubEvent, type RegionInfo, stats } from "./data";
 import { formatVerifiedDate } from "./dates";
+import { sitePublisherRef } from "./schema";
 
 export interface Faq { q: string; a: string }
 
@@ -208,6 +209,7 @@ export function faqJsonLd(faqs: Faq[]) {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    publisher: sitePublisherRef(getSiteUrl()),
     mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
   };
 }
@@ -218,6 +220,7 @@ export function clubFaqJsonLd(faqs: Faq[], lastVerified: string, organizationId:
     "@type": "FAQPage",
     dateModified: lastVerified,
     about: { "@id": organizationId },
+    publisher: sitePublisherRef(getSiteUrl()),
     mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
   };
 }

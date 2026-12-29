@@ -11,6 +11,7 @@ export function GET() {
   lines.push("Dates are reproduced as published by each club. When a club has only a seasonal or typical window, it is labeled \"Watch / Expected Window\" and no date is inferred. Always confirm details with the club.", "");
   lines.push("## Main pages", "");
   lines.push(`- [Home: deadlines, tryouts, clubs, FAQ](${site}/)`);
+  lines.push(`- [About & methodology](${site}/about)`);
   lines.push(`- [Sitemap](${site}/sitemap.xml)`, "");
   lines.push("## Regions", "");
   for (const r of REGIONS) {

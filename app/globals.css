@@ -181,6 +181,11 @@ h3 { font-size: 1.05rem; }
 .modal .nl-row input { border-color: #cfc8b8; }
 .modal-close { position: absolute; top: 0.5rem; right: 0.7rem; border: 0; background: none; font-size: 1.6rem; cursor: pointer; color: var(--muted); }
 
+/* About */
+.about-copy { max-width: 70ch; }
+.about-copy p { margin: 0 0 0.9rem; color: #2d4038; }
+.about-copy p:last-child { margin-bottom: 0; }
+
 /* Footer */
 .site-footer { background: #0a2a21; color: #d7e6df; margin-top: 2rem; padding: 1.6rem 0; }
 .footer-title { font-weight: 700; color: #fff; }
