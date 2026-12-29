@@ -3,7 +3,9 @@ import "./globals.css";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SecondClickModal from "@/components/SecondClickModal";
+import JsonLd from "@/components/JsonLd";
 import { getSiteUrl } from "@/lib/data";
+import { siteOrganizationJsonLd } from "@/lib/schema";
 
 const site = getSiteUrl();
 
@@ -40,6 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
+        <JsonLd data={siteOrganizationJsonLd(site)} />
         <SiteHeader />
         <main>{children}</main>
         <SiteFooter />

@@ -8,7 +8,7 @@ import Link from "next/link";
 import { allEvents, clubs, closingSoon, sortEvents, stats, watchCards, getSiteUrl, REGIONS } from "@/lib/data";
 import { todayInEastern } from "@/lib/dates";
 import { faqJsonLd, homeFaqs } from "@/lib/faq";
-import { eventListJsonLd, orgListJsonLd } from "@/lib/schema";
+import { eventListJsonLd, orgListJsonLd, siteWebsiteJsonLd } from "@/lib/schema";
 
 export const dynamic = "force-dynamic";
 
@@ -22,8 +22,7 @@ export default function HomePage() {
 
   return (
     <>
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: "Carolinas Lax", url: site, description: "Youth lacrosse tryouts, registration deadlines, clubs, and Instagram watchlist for South Carolina and North Carolina." }} />
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "Organization", name: "Carolinas Lax", url: site, description: "Youth lacrosse tryouts, registration deadlines, clubs, and Instagram watchlist for South Carolina and North Carolina." }} />
+      <JsonLd data={siteWebsiteJsonLd(site)} />
       <JsonLd data={orgListJsonLd(clubs, site)} />
       <JsonLd data={eventListJsonLd(events, site)} />
       <JsonLd data={faqJsonLd(faqs)} />
