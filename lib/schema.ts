@@ -69,6 +69,8 @@ import {
   extractDatedDates,
   isIsoDateOrDateTime,
   isNonEventReferenceDate,
+  isSeasonClosingDate,
+  isWindowEndDate,
   todayInEastern,
   type FoundDate,
 } from "./dates";
@@ -113,8 +115,10 @@ interface DateRange {
 interface EventSchedule {
   dates: string[];
   sessionDates: string[];
+  sessionRanges: DateRange[];
   range: DateRange | null;
   series: boolean;
+  endDateOnly: string | null;
 }
 
 const STREET_RE =
@@ -151,14 +155,51 @@ export function parseEventSchedule(dates: string | null): EventSchedule {
       rangePairs.push({ start: found[i].iso, end: found[i + 1].iso });
     }
   }
-  const range = rangePairs.find((r) => daysBetween(r.start, r.end) >= 1) ?? null;
+  const sessionRanges = rangePairs.filter((r) => daysBetween(r.start, r.end) >= 1);
+  if (sessionRanges.length >= 2) {
+    return {
+      dates: found.map((f) => f.iso),
+      sessionDates: sessionRanges.map((r) => r.start),
+      sessionRanges,
+      range: null,
+      series: true,
+      endDateOnly: null,
+    };
+  }
+  const windowEndDates = found.filter((f) => isWindowEndDate(text, f));
+  const closingDates = found.filter((f) => isSeasonClosingDate(text, f) && !isWindowEndDate(text, f));
+  const startDates = found.filter((f) => !isWindowEndDate(text, f) && !isSeasonClosingDate(text, f));
+  if (!startDates.length && windowEndDates.length) {
+    return {
+      dates: [],
+      sessionDates: [],
+      sessionRanges: [],
+      range: null,
+      series: false,
+      endDateOnly: windowEndDates[windowEndDates.length - 1].iso,
+    };
+  }
+  if (startDates.length === 1 && (closingDates.length || windowEndDates.length) && !sessionRanges.length) {
+    const end = (closingDates.at(-1) || windowEndDates.at(-1))!.iso;
+    return {
+      dates: [startDates[0].iso, end],
+      sessionDates: [],
+      sessionRanges: [],
+      range: { start: startDates[0].iso, end },
+      series: false,
+      endDateOnly: null,
+    };
+  }
+  const range = sessionRanges[0] ?? null;
   const sessionDates = range ? found.filter((f) => f.iso !== range.start && f.iso !== range.end).map((f) => f.iso) : found.map((f) => f.iso);
   const series = !range && found.length >= 2;
   return {
     dates: found.map((f) => f.iso),
     sessionDates: series ? found.map((f) => f.iso) : sessionDates,
+    sessionRanges: [],
     range,
     series,
+    endDateOnly: null,
   };
 }
 
@@ -390,6 +431,16 @@ export function eventJsonLdNodes(e: FlatEvent, site: string, today = todayInEast
   const schedule = parseEventSchedule(e.dates);
   const time = parseEventTimeRange(e.dates);
 
+  if (schedule.sessionRanges.length >= 2) {
+    const upcoming = schedule.sessionRanges.filter((r) => r.end >= today);
+    const sessions = upcoming.length ? upcoming : [schedule.sessionRanges[schedule.sessionRanges.length - 1]];
+    return sessions.map((session) => {
+      const start = stamp(session.start, time, false);
+      const end = stamp(session.end, time, Boolean(time));
+      return sportsEventNode(e, site, start, end !== start ? end : undefined);
+    });
+  }
+
   if (schedule.series && schedule.sessionDates.length >= 2) {
     return upcomingOrFallback(schedule.sessionDates, today).map((iso) =>
       sportsEventNode(e, site, stamp(iso, time, false), time ? stamp(iso, time, true) : undefined),
@@ -407,6 +458,10 @@ export function eventJsonLdNodes(e: FlatEvent, site: string, today = todayInEast
   if (schedule.dates.length) {
     const iso = upcomingOrFallback(schedule.dates, today)[0];
     return [sportsEventNode(e, site, stamp(iso, time, false), time ? stamp(iso, time, true) : undefined)];
+  }
+
+  if (schedule.endDateOnly) {
+    return [sportsEventNode(e, site, undefined, schedule.endDateOnly)];
   }
 
   return [sportsEventNode(e, site, undefined, undefined)];

@@ -76,6 +76,18 @@ export function isNonEventReferenceDate(text: string, found: FoundDate): boolean
   return /instagram|facebook|tiktok|social media|\bgraphic\b|\bposted\b|announced|announcement/i.test(around);
 }
 
+/** A published end-of-window date such as "through May 1, 2027" with no exact start day. */
+export function isWindowEndDate(text: string, found: FoundDate): boolean {
+  const before = text.slice(Math.max(0, found.index - 24), found.index);
+  return /\b(?:through|thru|until|ending)\s+$/i.test(before);
+}
+
+/** A later tournament or end-of-season date that is not a separate session start. */
+export function isSeasonClosingDate(text: string, found: FoundDate): boolean {
+  const before = text.slice(Math.max(0, found.index - 80), found.index);
+  return /tournament|end of season|season ends/i.test(before);
+}
+
 /** America/New_York UTC offset for a local civil date, e.g. "-05:00" or "-04:00". */
 export function easternOffset(isoDate: string, hour = 12, minute = 0): string {
   const hh = String(hour).padStart(2, "0");

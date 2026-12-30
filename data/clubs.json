@@ -656,6 +656,7 @@
     "instagramUrl": "https://www.instagram.com/team91clt/",
     "linktreeUrl": "https://linktr.ee/Team247lax",
     "typicalCadence": "Travel tryouts in summer/fall (Summer 2027 boys tryouts were Nov 16, 2026; girls Nov 19, 2026); winter academies and winter league; Ducks spring rec league late Feb-May.",
+    "lastVerified": "2026-12-29",
     "active2027Events": [
       {
         "name": "2027 Ducks Boys & Girls Spring Rec Lacrosse League",
@@ -664,6 +665,14 @@
         "venue": "Charlotte",
         "registrationUrl": "https://charlotte.team91lacrosse.com/2027-boys-ducks",
         "sourceUrl": "https://charlotte.team91lacrosse.com/2027-boys-ducks"
+      },
+      {
+        "name": "2027 Team 91 Charlotte Boys & Girls Summer Day Camps",
+        "dates": "Session I June 14-17, 2027; Session II June 21-24, 2027; Session III July 12-15, 2027; 8:00 AM-12:00 PM; boys and girls rising K-8th",
+        "deadline": "$250 before April 1st, $285 after April 1st (year not printed next to April 1)",
+        "venue": "William R. Davie Park - Turf Field, Charlotte",
+        "registrationUrl": "http://team91charlotte.leagueapps.com/events/5259911-2027-charlotte-boys--girls-day-camps",
+        "sourceUrl": "https://charlotte.team91lacrosse.com/2027-summer-camps/"
       }
     ]
   },
@@ -1032,7 +1041,17 @@
     "instagramUrl": "https://www.instagram.com/carolinayouthlacrosseclub/",
     "linktreeUrl": null,
     "typicalCadence": "Low-cost rec practices and games; fall clinics. Site blocked automated reading during this research.",
-    "active2027Events": []
+    "lastVerified": "2026-12-29",
+    "active2027Events": [
+      {
+        "name": "CYLC 2027 Spring Lacrosse",
+        "dates": "Mid-February through May 1, 2027 (weekday practices); 1.5-hour practices twice a week and one Saturday game. K-2nd Mondays/Wednesdays 6:00-7:15 PM; 3rd-4th Mondays/Wednesdays 6:00-7:30 PM; 5th-6th and 7th-8th Tuesdays/Thursdays 6:00-7:30 PM. Cost: K-2nd $150, 3rd-4th $290, 5th-6th $330, 7th-8th $395",
+        "deadline": null,
+        "venue": "Harris Creek Elementary front field, 3829 Forestville Rd, Raleigh, NC 27616",
+        "registrationUrl": "https://register.teamsnap.com/form/RapdE8tVzU3zhvwRXkRt4",
+        "sourceUrl": "https://www.cylclax.com/"
+      }
+    ]
   },
   {
     "name": "ULTIMATE Lacrosse Carolina (Triangle)",
@@ -1304,7 +1323,17 @@
     "instagramUrl": "https://www.instagram.com/carteretyouthlacrosse/",
     "linktreeUrl": null,
     "typicalCadence": "Spring and fall seasons in ECYLL; site says spring registration is open.",
-    "active2027Events": []
+    "lastVerified": "2026-12-29",
+    "active2027Events": [
+      {
+        "name": "CYLA Tomahawks Spring 2027",
+        "dates": "Practices start February 1, 2027 at Western Park, Cape Carteret; boys Tuesday and Thursday evenings, girls Wednesday and Thursday evenings. Saturday games March-May; 2027 ECYLL End of Season Tournament Saturday, May 8, 2027. Boys and girls ages 6-14",
+        "deadline": "Early bird discount available until December 31st (year not printed on the spring page); registration is open",
+        "venue": "Western Park, Cape Carteret",
+        "registrationUrl": "https://carteretyouthlacrosse.sportngin.com/register/form/941011346",
+        "sourceUrl": "https://carteretyouthlacrosse.com/cyla-spring-season"
+      }
+    ]
   },
   {
     "name": "Pitt County Youth Lacrosse (Pitt Lax)",
@@ -1397,6 +1426,7 @@
     "instagramUrl": "https://www.instagram.com/carolinaforcelax/",
     "linktreeUrl": null,
     "typicalCadence": "Spring rec February-May; spring/summer travel tryouts in February; fall travel.",
+    "lastVerified": "2026-12-29",
     "active2027Events": [
       {
         "name": "FREE Try Lacrosse Clinic",
@@ -1409,7 +1439,7 @@
       {
         "name": "Carolina Force Spring Rec 2027",
         "dates": "Practices Mondays & Wednesdays Feb 22 - May 5; Saturday games Mar 6 - May 1; boys and girls 1st-8th grade",
-        "deadline": "Girls spring rec sign-up by Sunday, Feb 14 (per club Instagram post shown on site)",
+        "deadline": "Boys and girls spring rec sign-up by Sunday, Feb 14 (club Instagram posts shown on the club site)",
         "venue": "Southern Pines (National Athletic Village listed for rec)",
         "registrationUrl": "https://carolinaforcelax.com/",
         "sourceUrl": "https://carolinaforcelax.com/"
