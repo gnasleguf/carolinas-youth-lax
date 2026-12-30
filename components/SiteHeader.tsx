@@ -13,6 +13,7 @@ export default function SiteHeader() {
           <span>Carolinas Lax</span>
         </Link>
         <nav className="header-nav" aria-label="Main">
+          <Link href="/tryouts">Tryouts &amp; Deadlines</Link>
           <Link href="/#deadlines">Deadlines</Link>
           <Link href="/#clubs">Clubs</Link>
           <Link href="/#regions">Regions</Link>

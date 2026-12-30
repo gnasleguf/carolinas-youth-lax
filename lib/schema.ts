@@ -408,8 +408,20 @@ export function parseEventOffer(e: FlatEvent, today = todayInEastern()) {
   };
 }
 
+export function clubPageUrl(site: string, slug: string) {
+  return `${site}/clubs/${slug}`;
+}
+
+export function clubEventPageUrl(site: string, e: Pick<FlatEvent, "clubSlug" | "id">) {
+  return `${clubPageUrl(site, e.clubSlug)}#event-${e.id}`;
+}
+
+export function clubOgImageUrl(site: string, slug: string) {
+  return `${clubPageUrl(site, slug)}/opengraph-image`;
+}
+
 function sportsEventNode(e: FlatEvent, site: string, startDate: string | undefined, endDate: string | undefined) {
-  const url = present(e.registrationUrl) || present(e.sourceUrl) || `${site}/regions/${e.regionSlug}`;
+  const clubUrl = clubPageUrl(site, e.clubSlug);
   const offer = parseEventOffer(e);
   return {
     "@type": "SportsEvent" as const,
@@ -420,9 +432,10 @@ function sportsEventNode(e: FlatEvent, site: string, startDate: string | undefin
     ...(endDate ? { endDate } : {}),
     eventStatus: "https://schema.org/EventScheduled",
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-    url,
+    url: clubEventPageUrl(site, e),
+    image: clubOgImageUrl(site, e.clubSlug),
     location: parseVenuePlace(e.venue, e.city, e.state),
-    organizer: { "@type": "SportsOrganization", name: e.clubName, sport: "Lacrosse" },
+    organizer: { "@type": "SportsOrganization", name: e.clubName, sport: "Lacrosse", url: clubUrl },
     ...(offer ? { offers: offer } : {}),
   };
 }
@@ -479,6 +492,33 @@ export function eventListJsonLd(list: FlatEvent[], site: string, name = "2026–
     name,
     numberOfItems: items.length,
     itemListElement: items.map((item, i) => ({ "@type": "ListItem", position: i + 1, item })),
+  };
+}
+
+/** ItemList of club pages for the /tryouts calendar. Does not embed SportsEvent nodes. */
+export function tryoutsItemListJsonLd(list: FlatEvent[], site: string, name = "2027 youth lacrosse tryouts and registration deadlines in SC & NC") {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name,
+    numberOfItems: list.length,
+    itemListElement: list.map((e, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: `${e.name} — ${e.clubName}`,
+      url: clubPageUrl(site, e.clubSlug),
+    })),
+  };
+}
+
+export function tryoutsBreadcrumbJsonLd(site: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: site },
+      { "@type": "ListItem", position: 2, name: "Tryouts & Deadlines", item: `${site}/tryouts` },
+    ],
   };
 }
 

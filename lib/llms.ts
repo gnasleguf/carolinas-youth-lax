@@ -95,6 +95,7 @@ export function buildLlmsTxt(today = todayInEastern()): string {
   );
   lines.push("## Main pages", "");
   lines.push(`- [Home: deadlines, tryouts, clubs, FAQ](${site}/)`);
+  lines.push(`- [Tryouts & Deadlines](${site}/tryouts)`);
   lines.push(`- [About & methodology](${site}/about)`);
   lines.push(`- [Sitemap](${site}/sitemap.xml)`, "");
   lines.push("## Regions", "");

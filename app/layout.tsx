@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     locale: "en_US",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Carolinas Lax | SC & NC Youth Lacrosse Tryouts & Deadlines",
     description: "2027 youth lacrosse tryouts, registration deadlines, and clubs across South Carolina and North Carolina.",
   },

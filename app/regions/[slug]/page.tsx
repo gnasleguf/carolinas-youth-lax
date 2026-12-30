@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description,
     alternates: { canonical: `/regions/${r.slug}` },
     openGraph: { title, description, url: `/regions/${r.slug}`, type: "website" },
-    twitter: { card: "summary", title, description },
+    twitter: { card: "summary_large_image", title, description },
   };
 }
 
@@ -73,6 +73,9 @@ export default async function RegionPage({ params }: { params: Promise<{ slug: s
           <h1>Youth lacrosse in {region.name}</h1>
           <p className="lede">
             {rc.length} verified {rc.length === 1 ? "program" : "programs"} around {region.places}: {events.length} announced 2026–2027 {events.length === 1 ? "event" : "events"} and {ig} Instagram {ig === 1 ? "account" : "accounts"} on the watchlist.
+          </p>
+          <p className="tryouts-all-link">
+            <Link href="/tryouts">See all upcoming SC &amp; NC tryouts</Link>
           </p>
         </div>
       </section>
