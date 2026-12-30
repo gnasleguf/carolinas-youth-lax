@@ -27,13 +27,27 @@ export function siteOrganizationJsonLd(site: string) {
   };
 }
 
-export function siteWebsiteJsonLd(site: string) {
+export function siteWebsiteJsonLd(site: string, dateModified?: string) {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "Carolinas Lax",
     url: site,
     description: "Youth lacrosse tryouts, registration deadlines, clubs, and Instagram watchlist for South Carolina and North Carolina.",
+    publisher: sitePublisherRef(site),
+    ...(dateModified ? { dateModified } : {}),
+  };
+}
+
+export function collectionPageJsonLd(site: string, url: string, name: string, description: string, dateModified: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name,
+    url,
+    description,
+    dateModified,
+    isPartOf: { "@type": "WebSite", name: "Carolinas Lax", url: site },
     publisher: sitePublisherRef(site),
   };
 }
@@ -73,12 +87,13 @@ export function orgJsonLd(c: Club, site: string) {
   };
 }
 
-export function orgListJsonLd(list: Club[], site: string, name = "Youth lacrosse clubs in South Carolina and North Carolina") {
+export function orgListJsonLd(list: Club[], site: string, name = "Youth lacrosse clubs in South Carolina and North Carolina", dateModified?: string) {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name,
     numberOfItems: list.length,
+    ...(dateModified ? { dateModified } : {}),
     itemListElement: list.map((c, i) => ({ "@type": "ListItem", position: i + 1, item: orgJsonLd(c, site) })),
   };
 }

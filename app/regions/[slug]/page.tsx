@@ -7,10 +7,10 @@ import FaqList from "@/components/FaqList";
 import SubmitForm from "@/components/SubmitForm";
 import SponsorSection from "@/components/SponsorSection";
 import JsonLd from "@/components/JsonLd";
-import { REGIONS, allEvents, clubsInRegion, closingSoon, getSiteUrl, regionBySlug, sortEvents, watchCards } from "@/lib/data";
+import { REGIONS, allEvents, clubsInRegion, closingSoon, directoryLastModified, getSiteUrl, regionBySlug, sortEvents, watchCards } from "@/lib/data";
 import { todayInEastern } from "@/lib/dates";
 import { faqJsonLd, regionFaqs } from "@/lib/faq";
-import { eventListJsonLd, orgListJsonLd } from "@/lib/schema";
+import { collectionPageJsonLd, eventListJsonLd, orgListJsonLd } from "@/lib/schema";
 
 export const dynamic = "force-dynamic";
 export const dynamicParams = false;
@@ -47,10 +47,14 @@ export default async function RegionPage({ params }: { params: Promise<{ slug: s
   const faqs = regionFaqs(region);
   const site = getSiteUrl();
   const ig = rc.filter((c) => c.instagramHandle).length;
+  const dateModified = directoryLastModified();
+  const regionUrl = `${site}/regions/${region.slug}`;
+  const regionDescription = `${rc.length} youth lacrosse ${rc.length === 1 ? "program" : "programs"} in ${region.name} (${region.places}). 2027 tryouts, registration deadlines, rec leagues, and Instagram accounts for parents.`;
 
   return (
     <>
-      <JsonLd data={orgListJsonLd(rc, site, `Youth lacrosse clubs in ${region.name}`)} />
+      <JsonLd data={collectionPageJsonLd(site, regionUrl, `Youth Lacrosse in ${region.name}`, regionDescription, dateModified)} />
+      <JsonLd data={orgListJsonLd(rc, site, `Youth lacrosse clubs in ${region.name}`, dateModified)} />
       {events.length > 0 && <JsonLd data={eventListJsonLd(events, site, `2026–2027 youth lacrosse events in ${region.name}`)} />}
       <JsonLd data={faqJsonLd(faqs)} />
       <JsonLd data={{

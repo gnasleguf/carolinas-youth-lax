@@ -5,10 +5,10 @@ import SubmitForm from "@/components/SubmitForm";
 import SponsorSection from "@/components/SponsorSection";
 import JsonLd from "@/components/JsonLd";
 import Link from "next/link";
-import { allEvents, clubs, closingSoon, sortEvents, stats, watchCards, getSiteUrl, REGIONS } from "@/lib/data";
+import { allEvents, clubs, closingSoon, directoryLastModified, sortEvents, stats, watchCards, getSiteUrl, REGIONS } from "@/lib/data";
 import { todayInEastern } from "@/lib/dates";
 import { faqJsonLd, homeFaqs } from "@/lib/faq";
-import { eventListJsonLd, orgListJsonLd, siteWebsiteJsonLd } from "@/lib/schema";
+import { collectionPageJsonLd, eventListJsonLd, orgListJsonLd, siteWebsiteJsonLd } from "@/lib/schema";
 
 export const dynamic = "force-dynamic";
 
@@ -19,11 +19,21 @@ export default function HomePage() {
   const closing = closingSoon(today, 75, 20);
   const faqs = homeFaqs();
   const site = getSiteUrl();
+  const dateModified = directoryLastModified();
 
   return (
     <>
-      <JsonLd data={siteWebsiteJsonLd(site)} />
-      <JsonLd data={orgListJsonLd(clubs, site)} />
+      <JsonLd data={siteWebsiteJsonLd(site, dateModified)} />
+      <JsonLd
+        data={collectionPageJsonLd(
+          site,
+          site,
+          "Carolinas Lax",
+          "Youth lacrosse tryouts, registration deadlines, clubs, and Instagram watchlist for South Carolina and North Carolina.",
+          dateModified,
+        )}
+      />
+      <JsonLd data={orgListJsonLd(clubs, site, undefined, dateModified)} />
       <JsonLd data={eventListJsonLd(events, site)} />
       <JsonLd data={faqJsonLd(faqs)} />
 

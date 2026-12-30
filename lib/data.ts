@@ -65,6 +65,11 @@ export function clubLastVerified(club: Club): string {
   return club.lastVerified?.trim() || DEFAULT_LAST_VERIFIED;
 }
 
+/** Newest per-club verified date used for club-page dateModified and directory freshness. */
+export function directoryLastModified(): string {
+  return clubs.map(clubLastVerified).sort().at(-1) || DEFAULT_LAST_VERIFIED;
+}
+
 export function regionBySlug(slug: string) {
   return REGIONS.find((r) => r.slug === slug);
 }
