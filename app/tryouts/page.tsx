@@ -15,7 +15,7 @@ import {
 
 const title = "2027 Youth Lacrosse Tryouts & Registration Deadlines in SC & NC | Carolinas Lax";
 const description =
-  "Every upcoming youth lacrosse tryout, open house, and registration deadline in South Carolina and North Carolina, sorted by date. Updated daily.";
+  "Upcoming youth lacrosse tryouts, open houses, and registration deadlines published by clubs in South Carolina and North Carolina, sorted by date.";
 
 export const dynamic = "force-static";
 
