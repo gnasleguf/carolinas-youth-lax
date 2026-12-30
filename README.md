@@ -6,7 +6,7 @@ The site includes:
 
 - 66 verified SC/NC clubs and rec leagues
 - 44 Instagram handles
-- 51 dated 2026–2027 events
+- 54 dated 2026–2027 events
 - 13 regional SEO landing pages under `/regions/[slug]`
 - 66 individual club SEO pages under `/clubs/[slug]`
 - `/about` page covering directory scope and listing methodology

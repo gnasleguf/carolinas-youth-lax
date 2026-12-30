@@ -1,5 +1,5 @@
 import clubsJson from "@/data/clubs.json";
-import { extractDatedDates, todayInEastern, daysBetween, isNonEventReferenceDate } from "./dates";
+import { extractDatedDates, todayInEastern, daysBetween, isNonEventReferenceDate, isWindowEndDate } from "./dates";
 
 export interface ClubEvent {
   name: string;
@@ -164,6 +164,7 @@ function eventKeyDates(dates: string | null, name: string): KeyDate[] {
   const tryout = /tryout/i.test(name);
   return found
     .filter((f) => !isNonEventReferenceDate(dates || "", f))
+    .filter((f) => !isWindowEndDate(dates || "", f))
     .filter((f) => f.iso >= "2026-06-01")
     .map((f) => ({ iso: f.iso, label: tryout ? "Tryout date" : "Event date", kind: "event" as const }));
 }

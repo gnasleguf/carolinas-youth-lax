@@ -10,6 +10,9 @@ const issues: string[] = [];
 if (clubs.length !== 66) {
   issues.push(`Expected 66 clubs, found ${clubs.length}`);
 }
+if (events.length !== 54) {
+  issues.push(`Expected 54 event listings, found ${events.length}`);
+}
 
 let sportsEventCount = 0;
 for (const event of events) {
@@ -58,6 +61,34 @@ if (!rivalStarts.includes("2027-01-02") || !rivalStarts.includes("2027-01-16")) 
 }
 if (rivalStarts.some((d) => d?.startsWith("2026-12-19"))) {
   issues.push("Carolina Rivals Winter Academy still emits the past December 19, 2026 session");
+}
+
+const cylc = clubEvents("carolina-youth-lacrosse-club").flatMap((e) => eventJsonLdNodes(e, site, today));
+if (cylc.length !== 1 || cylc[0]?.startDate || cylc[0]?.endDate !== "2027-05-01") {
+  issues.push(`CYLC spring JSON-LD dates were ${cylc[0]?.startDate} / ${cylc[0]?.endDate}`);
+}
+if (cylc[0]?.location.address && "streetAddress" in cylc[0].location.address && cylc[0].location.address.streetAddress !== "3829 Forestville Rd") {
+  issues.push(`CYLC streetAddress was ${"streetAddress" in cylc[0].location.address ? cylc[0].location.address.streetAddress : "missing"}`);
+}
+
+const cyla = clubEvents("carteret-youth-lacrosse-association-tomahawks").flatMap((e) => eventJsonLdNodes(e, site, today));
+if (cyla.length !== 1 || cyla[0]?.startDate !== "2027-02-01" || cyla[0]?.endDate !== "2027-05-08") {
+  issues.push(`CYLA spring JSON-LD dates were ${cyla.map((n) => `${n.startDate}/${n.endDate}`).join(", ") || "none"}`);
+}
+
+const team91Camps = clubEvents("team-91-charlotte")
+  .filter((e) => /Summer Day Camps/.test(e.name))
+  .flatMap((e) => eventJsonLdNodes(e, site, today));
+const campStarts = team91Camps.map((n) => n.startDate);
+const campEnds = team91Camps.map((n) => n.endDate);
+if (
+  campStarts.join(",") !== "2027-06-14T08:00:00-04:00,2027-06-21T08:00:00-04:00,2027-07-12T08:00:00-04:00" ||
+  campEnds.join(",") !== "2027-06-17T12:00:00-04:00,2027-06-24T12:00:00-04:00,2027-07-15T12:00:00-04:00"
+) {
+  issues.push(`Team 91 summer camp sessions were ${team91Camps.map((n) => `${n.startDate}/${n.endDate}`).join(", ") || "none"}`);
+}
+if (team91Camps[0]?.offers?.price !== "250") {
+  issues.push(`Team 91 summer camp offer was ${JSON.stringify(team91Camps[0]?.offers)}`);
 }
 
 if (issues.length) {
