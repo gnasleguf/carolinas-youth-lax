@@ -791,7 +791,17 @@
     "instagramUrl": "https://www.instagram.com/runningrebelslacrosse/",
     "linktreeUrl": null,
     "typicalCadence": "Spring rec league; fall travel tryouts in July.",
-    "active2027Events": []
+    "lastVerified": "2026-12-31",
+    "active2027Events": [
+      {
+        "name": "Running Rebels Spring 2027",
+        "dates": "Spring 2027 (February-May); no lacrosse during school break or Easter break. Boys Middle School Varsity & JV (6th-8th), Boys 12U (5th-6th), Boys 10U (3rd-4th), Boys 8U (K-2nd), Girls Middle School (6th-8th), Girls Elementary (K-5th)",
+        "deadline": "Registration open for all teams; no closing date published",
+        "venue": "Cornelius Road Park, 247 Cornelius Road, Mooresville, NC 28117",
+        "registrationUrl": "https://www.runningrebelslc.com/page/show/8928622-running-rebels-spring-2027-all-teams",
+        "sourceUrl": "https://www.runningrebelslc.com/page/show/8928622-running-rebels-spring-2027-all-teams"
+      }
+    ]
   },
   {
     "name": "LKN Outlaws Lacrosse Club",
@@ -1428,15 +1438,15 @@
     "instagramUrl": "https://www.instagram.com/carolinaforcelax/",
     "linktreeUrl": null,
     "typicalCadence": "Spring rec February-May; spring/summer travel tryouts in February; fall travel.",
-    "lastVerified": "2026-12-29",
+    "lastVerified": "2026-12-31",
     "active2027Events": [
       {
         "name": "FREE Try Lacrosse Clinic",
-        "dates": "Saturday, January 23, 2027, 10 AM-1 PM; ages 6-14",
+        "dates": "Saturday, January 23, 2027, 12:00 PM-1:00 PM; ages 6-14",
         "deadline": null,
         "venue": "Campbell House fields, Southern Pines",
-        "registrationUrl": "https://carolinaforcelax.com/",
-        "sourceUrl": "https://carolinaforcelax.com/"
+        "registrationUrl": "https://carolinaforcelax.com/camps-and-clinics/",
+        "sourceUrl": "https://carolinaforcelax.com/camps-and-clinics/"
       },
       {
         "name": "Carolina Force Spring Rec 2027",
