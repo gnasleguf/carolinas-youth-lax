@@ -335,7 +335,7 @@ function hitLabel(hit: MoneyHit): string {
   return `${hit.before} ${hit.after}`;
 }
 
-function firstDateNear(text: string, lead: RegExp): string | null {
+function firstDateNear(text: string, lead: RegExp, today: string): string | null {
   const m = lead.exec(text);
   if (!m) return null;
   const slice = text.slice(m.index, m.index + m[0].length + 28);
@@ -347,16 +347,15 @@ function firstDateNear(text: string, lead: RegExp): string | null {
   if (loose[0].includes("/")) {
     const month = Number(loose[1]);
     const day = Number(loose[2]);
-    let year = loose[3] ? Number(loose[3]) : Number(todayInEastern().slice(0, 4));
+    let year = loose[3] ? Number(loose[3]) : Number(today.slice(0, 4));
     if (year < 100) year += 2000;
-    if (!loose[3] && `${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}` < todayInEastern().slice(5) && month < 6) year += 1;
+    if (!loose[3] && `${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}` < today.slice(5) && month < 6) year += 1;
     return `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
   }
   const months: Record<string, number> = { jan: 1, january: 1, feb: 2, february: 2, mar: 3, march: 3, apr: 4, april: 4, may: 5, jun: 6, june: 6, jul: 7, july: 7, aug: 8, august: 8, sep: 9, sept: 9, september: 9, oct: 10, october: 10, nov: 11, november: 11, dec: 12, december: 12 };
   const month = months[loose[1].toLowerCase()];
   const day = Number(loose[2]);
   if (!month) return null;
-  const today = todayInEastern();
   let year = Number(today.slice(0, 4));
   const md = `${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
   if (md < today.slice(5) && month <= 6) year += 1;
@@ -383,8 +382,8 @@ export function parseEventOffer(e: FlatEvent, today = todayInEastern()) {
     const regular = hits.find((h) => /regular/i.test(h.before));
     const early = hits.find((h) => /early/i.test(hitLabel(h)));
     const later = hits.find((h) => /\bthen\b|on\/after|beginning|starting|\blate\b/i.test(hitLabel(h)));
-    const earlyUntil = firstDateNear(blob, /(early(?:\s*bird)?|early registration).{0,40}?(?:until|through|ended|ends)/i) ?? firstDateNear(blob, /(?:until|through|ended|ends)\s+/i);
-    const lateFrom = firstDateNear(blob, /(?:late|starting|beginning|on\/after|then).{0,24}/i);
+    const earlyUntil = firstDateNear(blob, /(early(?:\s*bird)?|early registration).{0,40}?(?:until|through|ended|ends)/i, today) ?? firstDateNear(blob, /(?:until|through|ended|ends)\s+/i, today);
+    const lateFrom = firstDateNear(blob, /(?:late|starting|beginning|on\/after|then).{0,24}/i, today);
     if (early && earlyUntil && today <= earlyUntil) price = early.amount;
     else if (later && lateFrom && today >= lateFrom) price = later.amount;
     else if (regular) price = regular.amount;
@@ -420,9 +419,9 @@ export function clubOgImageUrl(site: string, slug: string) {
   return `${clubPageUrl(site, slug)}/opengraph-image`;
 }
 
-function sportsEventNode(e: FlatEvent, site: string, startDate: string | undefined, endDate: string | undefined) {
+function sportsEventNode(e: FlatEvent, site: string, startDate: string | undefined, endDate: string | undefined, today: string) {
   const clubUrl = clubPageUrl(site, e.clubSlug);
-  const offer = parseEventOffer(e);
+  const offer = parseEventOffer(e, today);
   return {
     "@type": "SportsEvent" as const,
     name: `${e.name} — ${e.clubName}`,
@@ -450,13 +449,13 @@ export function eventJsonLdNodes(e: FlatEvent, site: string, today = todayInEast
     return sessions.map((session) => {
       const start = stamp(session.start, time, false);
       const end = stamp(session.end, time, Boolean(time));
-      return sportsEventNode(e, site, start, end !== start ? end : undefined);
+      return sportsEventNode(e, site, start, end !== start ? end : undefined, today);
     });
   }
 
   if (schedule.series && schedule.sessionDates.length >= 2) {
     return upcomingOrFallback(schedule.sessionDates, today).map((iso) =>
-      sportsEventNode(e, site, stamp(iso, time, false), time ? stamp(iso, time, true) : undefined),
+      sportsEventNode(e, site, stamp(iso, time, false), time ? stamp(iso, time, true) : undefined, today),
     );
   }
 
@@ -465,19 +464,19 @@ export function eventJsonLdNodes(e: FlatEvent, site: string, today = todayInEast
     const endDay = schedule.range.end >= startDay ? schedule.range.end : startDay;
     const start = stamp(startDay, time, false);
     const end = stamp(endDay, time, Boolean(time));
-    return [sportsEventNode(e, site, start, end !== start ? end : undefined)];
+    return [sportsEventNode(e, site, start, end !== start ? end : undefined, today)];
   }
 
   if (schedule.dates.length) {
     const iso = upcomingOrFallback(schedule.dates, today)[0];
-    return [sportsEventNode(e, site, stamp(iso, time, false), time ? stamp(iso, time, true) : undefined)];
+    return [sportsEventNode(e, site, stamp(iso, time, false), time ? stamp(iso, time, true) : undefined, today)];
   }
 
   if (schedule.endDateOnly) {
-    return [sportsEventNode(e, site, undefined, schedule.endDateOnly)];
+    return [sportsEventNode(e, site, undefined, schedule.endDateOnly, today)];
   }
 
-  return [sportsEventNode(e, site, undefined, undefined)];
+  return [sportsEventNode(e, site, undefined, undefined, today)];
 }
 
 export function eventJsonLd(e: FlatEvent, site: string) {

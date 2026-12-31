@@ -68,11 +68,12 @@
     "instagramUrl": "https://www.instagram.com/charlestonelitelacrosse/",
     "linktreeUrl": "https://linktr.ee/charlestonelitelacrosse",
     "typicalCadence": "Main tryouts in early January at Park West (Mount Pleasant); supplemental tryouts in March; fall program and Fall Sixes league. Also runs a Summerville team.",
+    "lastVerified": "2026-12-30",
     "active2027Events": [
       {
         "name": "2027 Charleston Elite Tryout (Summer 2027)",
-        "dates": "Saturday, January 9, 2027, 1:00-2:30 PM",
-        "deadline": "Registration Dec 2, 2026 - Jan 9, 2027; $50 per player",
+        "dates": "Wednesday, January 6, 2027, 6:00-7:30 PM; boys, grad years 2031-2039",
+        "deadline": "Registration Dec 2, 2026 - Jan 6, 2027; $50 per player (pinnie included)",
         "venue": "Park West Recreation Multipurpose Field, Mount Pleasant, SC 29466",
         "registrationUrl": "http://charlestonelitelacrosse.leagueapps.com/clubteams/5248721-2027-charleston-elite-tryout",
         "sourceUrl": "http://charlestonelitelacrosse.leagueapps.com/clubteams/5248721-2027-charleston-elite-tryout"
@@ -790,7 +791,17 @@
     "instagramUrl": "https://www.instagram.com/runningrebelslacrosse/",
     "linktreeUrl": null,
     "typicalCadence": "Spring rec league; fall travel tryouts in July.",
-    "active2027Events": []
+    "lastVerified": "2026-12-31",
+    "active2027Events": [
+      {
+        "name": "Running Rebels Spring 2027",
+        "dates": "Spring 2027 (February-May); no lacrosse during school break or Easter break. Boys Middle School Varsity & JV (6th-8th), Boys 12U (5th-6th), Boys 10U (3rd-4th), Boys 8U (K-2nd), Girls Middle School (6th-8th), Girls Elementary (K-5th)",
+        "deadline": "Registration open for all teams; no closing date published",
+        "venue": "Cornelius Road Park, 247 Cornelius Road, Mooresville, NC 28117",
+        "registrationUrl": "https://www.runningrebelslc.com/page/show/8928622-running-rebels-spring-2027-all-teams",
+        "sourceUrl": "https://www.runningrebelslc.com/page/show/8928622-running-rebels-spring-2027-all-teams"
+      }
+    ]
   },
   {
     "name": "LKN Outlaws Lacrosse Club",
@@ -915,11 +926,12 @@
     "instagramUrl": "https://www.instagram.com/919lacrossenc/",
     "linktreeUrl": null,
     "typicalCadence": "7v7 and 3v3 leagues, camps and training year-round.",
+    "lastVerified": "2026-12-30",
     "active2027Events": [
       {
         "name": "Iron Man 3v3 League (Jan/Feb)",
         "dates": "January-February (winter league); grades K-10th",
-        "deadline": "Register by Dec 28",
+        "deadline": "Registration extended to Jan 4, 2027; limited spots",
         "venue": null,
         "registrationUrl": "https://www.919lacrossenc.com/",
         "sourceUrl": "https://www.919lacrossenc.com/"
@@ -1426,15 +1438,15 @@
     "instagramUrl": "https://www.instagram.com/carolinaforcelax/",
     "linktreeUrl": null,
     "typicalCadence": "Spring rec February-May; spring/summer travel tryouts in February; fall travel.",
-    "lastVerified": "2026-12-29",
+    "lastVerified": "2026-12-31",
     "active2027Events": [
       {
         "name": "FREE Try Lacrosse Clinic",
-        "dates": "Saturday, January 23, 2027, 10 AM-1 PM; ages 6-14",
+        "dates": "Saturday, January 23, 2027, 12:00 PM-1:00 PM; ages 6-14",
         "deadline": null,
         "venue": "Campbell House fields, Southern Pines",
-        "registrationUrl": "https://carolinaforcelax.com/",
-        "sourceUrl": "https://carolinaforcelax.com/"
+        "registrationUrl": "https://carolinaforcelax.com/camps-and-clinics/",
+        "sourceUrl": "https://carolinaforcelax.com/camps-and-clinics/"
       },
       {
         "name": "Carolina Force Spring Rec 2027",
