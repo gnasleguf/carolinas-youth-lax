@@ -17,7 +17,8 @@ const title = "2027 Youth Lacrosse Tryouts & Registration Deadlines in SC & NC |
 const description =
   "Upcoming youth lacrosse tryouts, open houses, and registration deadlines published by clubs in South Carolina and North Carolina, sorted by date.";
 
-export const dynamic = "force-static";
+/** Hourly ISR so upcoming dates and "closing this week" follow America/New_York without a new deploy. */
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: { absolute: title },
