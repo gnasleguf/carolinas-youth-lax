@@ -9,7 +9,9 @@ The site includes:
 - 55 dated 2026–2027 events
 - 13 regional SEO landing pages under `/regions/[slug]`
 - 66 individual club SEO pages under `/clubs/[slug]`
+- `/tryouts` calendar of upcoming dated tryouts and registration deadlines
 - `/about` page covering directory scope and listing methodology
+- Generated Open Graph images for the home page, club pages, and region pages
 - `/sitemap.xml`, `/robots.txt`, and `/llms.txt`
 - JSON-LD schema for the site, clubs, events, FAQs, and breadcrumbs
 - Newsletter capture in the top-left header and on the second club/event card click
@@ -66,7 +68,7 @@ Newsletter signups and listing/sponsorship inquiries are accepted by `/api/subsc
 
 ## Project layout
 
-- `app/` — App Router pages, `sitemap.ts`, `robots.ts`, `llms.txt`, and API routes
+- `app/` — App Router pages, generated Open Graph images, `sitemap.ts`, `robots.ts`, `llms.txt`, and API routes
 - `components/` — directory UI, newsletter capture, second-click modal, sponsorship
 - `data/clubs.json` — club, Instagram, and 2026–2027 event records
 - `lib/` — data helpers, date parsing, FAQ copy, and JSON-LD builders

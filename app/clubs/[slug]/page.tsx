@@ -75,7 +75,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description,
     alternates: { canonical: path },
     openGraph: { title, description, url: path, type: "website" },
-    twitter: { card: "summary", title, description },
+    twitter: { card: "summary_large_image", title, description },
   };
 }
 
@@ -140,6 +140,9 @@ export default async function ClubPage({ params }: { params: Promise<{ slug: str
             <span>{club.gender}</span>
             <span>Ages: {club.ageGroups}</span>
           </div>
+          <p className="tryouts-all-link">
+            <Link href="/tryouts">See all upcoming SC &amp; NC tryouts</Link>
+          </p>
         </div>
       </section>
 

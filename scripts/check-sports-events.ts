@@ -1,6 +1,6 @@
 import { allEvents, clubs, getSiteUrl } from "../lib/data";
 import { todayInEastern } from "../lib/dates";
-import { eventJsonLdNodes, sportsEventDateIssues } from "../lib/schema";
+import { clubEventPageUrl, clubOgImageUrl, clubPageUrl, eventJsonLdNodes, sportsEventDateIssues } from "../lib/schema";
 
 /** Frozen clock for club-specific JSON-LD fixtures so exact dates stay stable as real time passes. */
 const FIXTURE_TODAY = "2026-12-30";
@@ -36,9 +36,30 @@ for (const event of events) {
   const nodes = eventJsonLdNodes(event, site, today);
   sportsEventCount += nodes.length;
   issues.push(...sportsEventDateIssues(event, site, today));
+  const clubUrl = clubPageUrl(site, event.clubSlug);
+  const eventUrl = clubEventPageUrl(site, event);
+  const imageUrl = clubOgImageUrl(site, event.clubSlug);
   for (const node of nodes) {
     if (node["@type"] !== "SportsEvent") {
       issues.push(`${event.clubName} / ${event.name}: JSON-LD @type is not SportsEvent`);
+    }
+    if (node.url !== eventUrl) {
+      issues.push(`${event.clubName} / ${event.name}: SportsEvent url was ${node.url}, expected ${eventUrl}`);
+    }
+    if (node.image !== imageUrl) {
+      issues.push(`${event.clubName} / ${event.name}: SportsEvent image was ${node.image}, expected ${imageUrl}`);
+    }
+    if (node.organizer?.url !== clubUrl) {
+      issues.push(`${event.clubName} / ${event.name}: organizer url was ${node.organizer?.url}, expected ${clubUrl}`);
+    }
+    const registrationUrl = event.registrationUrl && event.registrationUrl !== "None" ? event.registrationUrl : null;
+    if (node.offers) {
+      if (registrationUrl && node.offers.url !== registrationUrl) {
+        issues.push(`${event.clubName} / ${event.name}: offers.url was ${node.offers.url}, expected registration URL ${registrationUrl}`);
+      }
+    }
+    if (registrationUrl && node.url === registrationUrl) {
+      issues.push(`${event.clubName} / ${event.name}: SportsEvent url still points at the registration site`);
     }
   }
 }

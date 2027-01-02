@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   description: aboutSummary(),
   alternates: { canonical: "/about" },
   openGraph: { title, description: aboutSummary(), url: "/about", type: "website" },
-  twitter: { card: "summary", title, description: aboutSummary() },
+  twitter: { card: "summary_large_image", title, description: aboutSummary() },
 };
 
 export default function AboutPage() {

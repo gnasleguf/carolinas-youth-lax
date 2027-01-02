@@ -186,6 +186,26 @@ h3 { font-size: 1.05rem; }
 .about-copy p { margin: 0 0 0.9rem; color: #2d4038; }
 .about-copy p:last-child { margin-bottom: 0; }
 
+/* Tryouts calendar */
+.tryouts-all-link { margin: 0.9rem 0 0; }
+.tryouts-closing { padding-bottom: 0.6rem; }
+.tryouts-month h2 { margin-bottom: 0.8rem; }
+.tryouts-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+.tryouts-row { display: grid; grid-template-columns: 1fr; gap: 0.7rem; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 0.9rem 1rem; box-shadow: var(--shadow); }
+.tryouts-when p { margin: 0 0 0.55rem; }
+.tryouts-when p:last-child { margin-bottom: 0; }
+.tryouts-kicker { display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--green-2); }
+.tryouts-when strong { display: block; font-size: 0.98rem; }
+.tryouts-sub { display: block; font-size: 0.8rem; color: var(--muted); }
+.tryouts-club { margin: 0; font-weight: 700; }
+.tryouts-main h3 { margin: 0.15rem 0 0.35rem; }
+.tryouts-meta { margin: 0; font-size: 0.9rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+.tryouts-fee { font-weight: 700; color: var(--ink); }
+.tryouts-undated { margin: 0.8rem 0 0; padding-left: 1.15rem; display: grid; gap: 0.45rem; }
+@media (min-width: 760px) {
+  .tryouts-row { grid-template-columns: minmax(220px, 280px) 1fr; align-items: start; }
+}
+
 /* Footer */
 .site-footer { background: #0a2a21; color: #d7e6df; margin-top: 2rem; padding: 1.6rem 0; }
 .footer-title { font-weight: 700; color: #fff; }

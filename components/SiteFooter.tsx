@@ -13,7 +13,7 @@ export default function SiteFooter() {
         </nav>
         <p className="fine">
           Dates are copied from club websites, registration pages, and public Instagram posts, and shown as published. Where a club has only announced a season or typical timing, it is marked “Watch / Expected Window” rather than given a date. Always confirm with the club before registering.
-          {" "}<Link href="/about">About</Link> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">Sitemap</a>
+          {" "}<Link href="/tryouts">Tryouts &amp; Deadlines</Link> · <Link href="/about">About</Link> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">Sitemap</a>
         </p>
         <p className="fine">© {new Date().getFullYear()} Carolinas Lax · A Birdsong Holdings LLC project</p>
       </div>
