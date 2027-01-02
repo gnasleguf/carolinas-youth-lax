@@ -1,6 +1,9 @@
 import type { MetadataRoute } from "next";
 import { REGIONS, clubs, getSiteUrl, slugify } from "@/lib/data";
 
+/** Hourly ISR so lastModified is not frozen at the last deployment. */
+export const revalidate = 3600;
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const site = getSiteUrl();
   const now = new Date();

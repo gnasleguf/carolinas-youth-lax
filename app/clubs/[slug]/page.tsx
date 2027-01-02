@@ -22,6 +22,8 @@ import { clubFaqJsonLd, clubFaqs } from "@/lib/faq";
 import { eventJsonLdNodes, orgJsonLd } from "@/lib/schema";
 
 export const dynamicParams = false;
+/** Hourly ISR so countdowns, metadata, and JSON-LD follow America/New_York without a new deploy. */
+export const revalidate = 3600;
 
 export function generateStaticParams() {
   return clubs.map((c) => ({ slug: slugify(c.name) }));
@@ -102,7 +104,7 @@ export default async function ClubPage({ params }: { params: Promise<{ slug: str
       <JsonLd data={{ "@context": "https://schema.org", ...orgJsonLd(club, site) }} />
       <JsonLd data={clubFaqJsonLd(faqs, lastVerified, organizationId)} />
       {events.flatMap((e) =>
-        eventJsonLdNodes(e, site).map((node, i) => (
+        eventJsonLdNodes(e, site, today).map((node, i) => (
           <JsonLd key={`${e.id}-${node.startDate ?? "undated"}-${i}`} data={{ "@context": "https://schema.org", ...node }} />
         )),
       )}
