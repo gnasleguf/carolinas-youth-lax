@@ -4,6 +4,9 @@ import JsonLd from "@/components/JsonLd";
 import { getSiteUrl, stats } from "@/lib/data";
 import { aboutPageJsonLd } from "@/lib/schema";
 
+/** Hourly ISR so the shared footer year is not frozen at the last deployment. */
+export const revalidate = 3600;
+
 const title = "About Carolinas Lax: How We Track Youth Lacrosse in SC & NC";
 
 function aboutSummary() {
